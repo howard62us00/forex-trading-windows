@@ -172,3 +172,5 @@ table.cmp tr.diff th, table.cmp tr.diff td { background: var(--conf); }
 .btns a.mfbbtn { background: #111; color: #f28c28; }
 .col-src { width: 56px; }
 @media (max-width: 979px) { .col-src, .t-src { display: table-cell !important; } .col-src { width: 44px; } }
+.legend .lg-src { gap: 6px; }
+.dot { min-width: 12px; min-height: 12px; -webkit-print-color-adjust: exact; print-color-adjust: exact; forced-color-adjust: none; }
