@@ -200,11 +200,11 @@ function render() {
     const extra = w.others?.length ? ` <span class="hint">(also ${w.others.map((s) => `${fmtTime(s.a, false)}–${fmtTime(s.b, false)}`).join(', ')})</span>` : '';
     let body;
     if (!d.rows.length) body = `<div class="empty">No medium or high-impact news.</div>`;
-    else body = `<table class="ev"><thead><tr><th class="col-time" scope="col">Time</th><th class="col-cur" scope="col">Cur.</th><th class="col-imp" scope="col">Imp.</th><th scope="col">Event</th><th class="col-src" scope="col">Source</th></tr></thead><tbody>${d.rows.map((r) => {
+    else body = `<table class="ev"><thead><tr><th class="col-time" scope="col">Time</th><th class="col-cur" scope="col">Cur.</th><th class="col-imp" scope="col">Imp.</th><th scope="col">Event</th><th class="col-src" scope="col">Src.</th></tr></thead><tbody>${d.rows.map((r) => {
       state.rows.set(r.key, r);
       const inside = w.sessStart && r.t >= w.sessStart - RULES.afterMin * 60e3 && r.t <= w.sessEnd + RULES.beforeMin * 60e3;
       const cls = [r.e.timeConflict ? 'conf' : '', state.selected === r.key ? 'sel' : '', w.sessStart && !inside ? 'outside' : ''].join(' ');
-      const src = r.kind === 'both' ? '<span class="src both">FF + MFB</span>' : `<span class="src one">${r.kind === 'ff' ? 'FF' : 'MFB'} ${r.e.timeConflict ? 'time' : 'only'}</span>`;
+      const src = srcDots(r.kind === 'both' || r.kind === 'ff', r.kind === 'both' || r.kind === 'mfb');
       let note = '';
       if (r.e.timeConflict) note = `<span class="ev-note">${r.kind === 'ff' ? 'Forex Factory' : 'Myfxbook'} time · other site says ${esc(fmtTime(toMs((r.kind === 'ff' ? r.e.mfb : r.e.ff).time)))}</span>`;
       else if (r.e.impactConflict) note = `<span class="ev-note" style="color:var(--muted)">Impact differs: FF ${r.e.ff.impact}, MFB ${r.e.mfb.impact}</span>`;
@@ -220,6 +220,10 @@ function render() {
   renderPanel();
 }
 
+function srcDots(ff, mfb) {
+  const lab = ff && mfb ? 'Forex Factory and Myfxbook' : ff ? 'Forex Factory only' : 'Myfxbook only';
+  return `<span class="dots" role="img" aria-label="${lab}"><i class="dot ff${ff ? '' : ' off'}"></i><i class="dot mfb${mfb ? '' : ' off'}"></i></span>`;
+}
 function zoneLabel(z) { return (ZONES.find((x) => x[0] === z) || [z, z])[1]; }
 const isWide = () => window.matchMedia('(min-width: 760px)').matches;
 
@@ -243,15 +247,15 @@ function eventHtml(r, closable) {
     <div class="pb-head"><div><div class="sub">${esc(e.currency)} · ${esc(d ? d.name + ' ' + d.label : '')}</div><h2>${esc(e.title)}</h2>${mfb && ff && mfb.title !== e.title ? `<div class="hint">Myfxbook calls it “${esc(mfb.title)}”</div>` : ''}</div>
     ${closable ? '<button class="x" type="button" data-close aria-label="Close">×</button>' : ''}</div>
     ${call}
-    <table class="cmp"><thead><tr><th scope="col"></th><th scope="col">Forex Factory</th><th scope="col">Myfxbook</th></tr></thead><tbody>
+    <table class="cmp"><thead><tr><th scope="col"></th><th scope="col"><span class="sitehd"><i class="dot ff"></i>Forex Factory</span></th><th scope="col"><span class="sitehd"><i class="dot mfb"></i>Myfxbook</span></th></tr></thead><tbody>
       <tr class="${e.timeConflict ? 'diff' : ''}"><th scope="row">Time</th><td>${tm(ff)}</td><td>${tm(mfb)}</td></tr>
       <tr class="${e.impactConflict ? 'diff' : ''}"><th scope="row">Impact</th><td>${imp(ff)}</td><td>${imp(mfb)}</td></tr>
       <tr><th scope="row">Forecast</th><td>${val(ff, 'forecast')}</td><td>${val(mfb, 'forecast')}</td></tr>
       <tr><th scope="row">Previous</th><td>${val(ff, 'previous')}</td><td>${val(mfb, 'previous')}</td></tr>
     </tbody></table>
     <div class="btns">
-      ${ff ? `<a class="dark" href="${esc(ff.url)}" target="_blank" rel="noopener">Open on Forex Factory</a>` : '<a class="off">Not on Forex Factory</a>'}
-      ${mfb ? `<a class="light" href="${esc(mfb.url)}" target="_blank" rel="noopener">Open on Myfxbook</a>` : '<a class="off">Not on Myfxbook</a>'}
+      ${ff ? `<a class="ffbtn" href="${esc(ff.url)}" target="_blank" rel="noopener">Open on Forex Factory</a>` : '<a class="off">Not on Forex Factory</a>'}
+      ${mfb ? `<a class="mfbbtn" href="${esc(mfb.url)}" target="_blank" rel="noopener">Open on Myfxbook</a>` : '<a class="off">Not on Myfxbook</a>'}
     </div>
     <div class="hint">Forex Factory opens that day on its calendar. Myfxbook opens the event's own page. Both sites block being shown inside other apps, so they open in your browser.</div>
   </div>`;

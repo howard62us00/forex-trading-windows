@@ -162,3 +162,13 @@ table.cmp tr.diff th, table.cmp tr.diff td { background: var(--conf); }
 @media (min-width: 760px) and (max-width: 979px) { :root { --panel-w: 320px; } .chips { grid-template-columns: repeat(4, minmax(0, 1fr)); } .col-src, .t-src { display: none; } .panel { padding: 12px; } }
 .refreshed { font-size: 12px; color: var(--green); font-weight: 600; }
 .toast { position: fixed; left: 50%; bottom: max(24px, env(safe-area-inset-bottom)); transform: translateX(-50%); background: var(--ink); color: #fff; padding: 12px 16px; border-radius: 10px; font-size: 14px; font-weight: 600; z-index: 40; box-shadow: 0 6px 20px rgba(0,0,0,.2); max-width: calc(100vw - 32px); }
+.dots { display: inline-flex; gap: 5px; align-items: center; }
+.dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; box-sizing: border-box; flex-shrink: 0; }
+.dot.ff { background: #2563eb; }
+.dot.mfb { background: #f28c28; border: 3px solid #111; }
+.dot.off { background: none; border: 1.5px solid #c3c9d1; }
+.sitehd { display: inline-flex; gap: 6px; align-items: center; }
+.btns a.ffbtn { background: #2563eb; color: #fff; }
+.btns a.mfbbtn { background: #111; color: #f28c28; }
+.col-src { width: 56px; }
+@media (max-width: 979px) { .col-src, .t-src { display: table-cell !important; } .col-src { width: 44px; } }
