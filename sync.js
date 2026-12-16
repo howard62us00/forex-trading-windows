@@ -4,7 +4,8 @@ const PATH = 'data/mfb_week.json';
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-fetch('bookmarklet.txt', { cache: 'no-cache' }).then((r) => r.text()).then((t) => { $('code').value = t.trim(); });
+fetch('bookmarklet.txt', { cache: 'no-cache' }).then((r) => r.text()).then((t) => { $('code').value = t.trim(); $('dragLink').href = t.trim(); });
+$('dragLink').addEventListener('click', (e) => { e.preventDefault(); alert('Drag this button onto your bookmarks bar instead of clicking it. Then use it on the Myfxbook calendar page.'); });
 $('copyBtn').onclick = async () => {
   try { await navigator.clipboard.writeText($('code').value); $('copyBtn').textContent = 'Copied'; }
   catch (_) { $('code').select(); document.execCommand('copy'); $('copyBtn').textContent = 'Copied'; }

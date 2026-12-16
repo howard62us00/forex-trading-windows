@@ -44,8 +44,19 @@ details summary { cursor: pointer; font-weight: 700; min-height: 44px; display: 
   </section>
 
   <section class="card">
+    <h2>On a computer (Chrome or Microsoft Edge)</h2>
+    <ol>
+      <li><b>One time:</b> show the bookmarks bar by pressing <b>Ctrl+Shift+B</b> (Mac: Cmd+Shift+B). In Edge it's called the Favorites bar.</li>
+      <li><b>One time:</b> drag this button onto the bookmarks bar: <a id="dragLink" href="#" class="btn primary" style="display:inline-flex;text-decoration:none;color:#fff;margin:4px 0" title="Drag me to your bookmarks bar">FX Sync</a><br>
+        <span class="hint">If dragging doesn't work: tap <b>Copy bookmark code</b> under "One-time setup" below. Then right-click the bookmarks bar → <b>Add page…</b> (Chrome) or <b>Add favorite</b> (Edge), name it FX Sync, and paste the code as the URL.</span></li>
+      <li><b>Every Sunday:</b> open the <a href="https://www.myfxbook.com/forex-economic-calendar" target="_blank" rel="noopener">Myfxbook calendar</a> showing this week, then click <b>FX Sync</b> on the bookmarks bar.</li>
+      <li>This page opens. The first time on this computer, paste your GitHub key (see "One-time setup" below). Then click <b>Send week to the app</b>.</li>
+    </ol>
+  </section>
+
+  <section class="card">
     <details>
-      <summary>One-time setup on each phone</summary>
+      <summary>One-time setup (bookmark on phones, GitHub key)</summary>
       <div style="display:flex;flex-direction:column;gap:14px">
         <div><b>1. Save the FX Sync bookmark</b>
           <ol>
@@ -56,7 +67,7 @@ details summary { cursor: pointer; font-weight: 700; min-height: 44px; display: 
           <textarea id="code" readonly></textarea>
           <button class="btn" id="copyBtn" type="button" style="height:44px">Copy bookmark code</button>
         </div>
-        <div><b>2. Make a GitHub key (once; you can reuse it on both phones)</b>
+        <div><b>2. Make a GitHub key (once; you can reuse it on your phones and computer)</b>
           <ol>
             <li>On GitHub, go to <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Settings → Developer settings → Fine-grained tokens → Generate new token</a>.</li>
             <li>Name it "FX Windows sync" and set an expiration (a year is fine).</li>
@@ -72,6 +83,6 @@ details summary { cursor: pointer; font-weight: 700; min-height: 44px; display: 
 
   <a class="btn big" href="./" style="text-decoration:none">Back to the app</a>
 </div>
-<script src="sync.js?v=4"></script>
+<script src="sync.js?v=5"></script>
 </body>
 </html>
