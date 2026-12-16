@@ -151,7 +151,8 @@ function render() {
   $('weekTitle').textContent = `Week of ${first.label} – ${last.label}, ${last.p.y}`;
   const upd = state.data.updated ? new Date(state.data.updated) : null;
   showRefreshed();
-  $('updated').textContent = upd ? `News updated ${upd.toLocaleString('en-US', { timeZone: state.tz, weekday: 'short', hour: 'numeric', minute: '2-digit' })} · times shown in ${zoneLabel(state.tz)}` : '';
+  const synced = state.data.mfbSynced ? ` · Myfxbook week synced ${new Date(state.data.mfbSynced).toLocaleString('en-US', { timeZone: state.tz, weekday: 'short', hour: 'numeric', minute: '2-digit' })}` : '';
+  $('updated').textContent = upd ? `News updated ${upd.toLocaleString('en-US', { timeZone: state.tz, weekday: 'short', hour: 'numeric', minute: '2-digit' })} · times shown in ${zoneLabel(state.tz)}${synced}` : '';
 
   const notes = [];
   if (state.data.errors?.length) notes.push(`Last update had a problem: ${esc(state.data.errors.join('; '))}. Showing the most recent data we have.`);
@@ -160,7 +161,7 @@ function render() {
     const wd = (k) => new Date(k + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'long', timeZone: 'UTC' });
     const span = cov.from === cov.to ? wd(cov.from) : `${wd(cov.from)} to ${wd(cov.to)}`;
     if (state.days.some((d) => d.window.status !== 'closed' && (d.key < cov.from || d.key > cov.to))) {
-      notes.push(`Myfxbook only publishes about a day ahead, so it has news for ${esc(span)} so far. Other days show Forex Factory news only, and fill in as the week goes on.`);
+      notes.push(`Myfxbook news covers ${esc(span)} so far. Tap <b>Sync week</b> to load Myfxbook's full week; until then, other days show Forex Factory news only.`);
     }
   }
   if (state.tz !== RULES.rulesZone) notes.push('Windows follow New York trading days (2–10 AM ET, Sunday 7 PM–1 AM ET). Times are converted to your time zone.');

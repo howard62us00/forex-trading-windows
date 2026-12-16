@@ -44,7 +44,7 @@ jobs:
       - name: Package the site
         run: |
           mkdir -p _site
-          cp -r index.html app.css app.js sw.js manifest.webmanifest icons data _site/
+          cp -r index.html sync.html sync.js bookmarklet.txt app.css app.js sw.js manifest.webmanifest icons data _site/
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

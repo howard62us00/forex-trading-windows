@@ -21,6 +21,7 @@ UA = "Mozilla/5.0 (forex-windows personal calendar)"
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 STORE = DATA / "mfb_store.json"
+WEEK = DATA / "mfb_week.json"  # full week sent by the Sync week bookmark
 OUT = DATA / "calendar.json"
 
 KEEP = {"Medium": "medium", "High": "high"}
@@ -186,18 +187,33 @@ def main():
 
     start, end = week_bounds(ff)
     store = json.loads(STORE.read_text()) if STORE.exists() else []
-    by_key = {(m["currency"], m["title"], m["time"][:10]): m for m in store}
-    for m in mfb_new:
-        by_key[(m["currency"], m["title"], m["time"][:10])] = m  # newest wins (time changes)
-    mfb = [m for m in by_key.values()
-           if start <= datetime.fromisoformat(m["time"].replace("Z", "+00:00")) <= end]
+    week = []
+    if WEEK.exists():
+        try:
+            week = json.loads(WEEK.read_text()).get("events", [])
+        except ValueError as exc:
+            errors.append(f"Synced Myfxbook week unreadable: {exc}")
+    key = lambda m: (m["url"], m["time"][:10])
+    by_key = {}
+    for m in store:
+        by_key[key(m)] = m
+    for m in week:      # full week from the Sync week bookmark
+        by_key[key(m)] = m
+    for m in mfb_new:   # the RSS feed is newest for today/tomorrow (time changes)
+        old = by_key.get(key(m))
+        by_key[key(m)] = {**m, "title": old["title"]} if old else m
+    # Myfxbook lists its own sentiment snapshots as "events"; they aren't news.
+    mfb = [m for m in by_key.values() if not m["title"].lower().startswith("myfxbook ")
+           and start <= datetime.fromisoformat(m["time"].replace("Z", "+00:00")) <= end]
     STORE.write_text(json.dumps(sorted(mfb, key=lambda m: m["time"]), indent=1))
 
     mfb_dates = sorted({m["time"][:10] for m in mfb})
+    synced = json.loads(WEEK.read_text()).get("synced") if WEEK.exists() and week else None
     data = {
         "updated": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
         "weekStart": start.isoformat(), "weekEnd": end.isoformat(),
         "mfbCoverage": {"from": mfb_dates[0] if mfb_dates else None, "to": mfb_dates[-1] if mfb_dates else None},
+        "mfbSynced": synced,
         "errors": errors,
         "events": merge(ff, mfb),
     }

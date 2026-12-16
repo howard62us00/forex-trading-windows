@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16202b">
+<title>Sync Myfxbook week · FX Windows</title>
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css?v=4">
+<style>
+.wrap { max-width: 640px; margin: 0 auto; padding: max(16px, env(safe-area-inset-top)) 16px 48px; display: flex; flex-direction: column; gap: 16px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.card h2 { margin: 0; font-size: 17px; }
+.card ol { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
+textarea { width: 100%; height: 90px; font: 12px var(--mono); border: 1px solid var(--line); border-radius: 8px; padding: 8px; }
+.ok { color: var(--green); font-weight: 700; }
+.big { height: 48px; justify-content: center; font-size: 15px; }
+details summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div><div class="eyebrow">FX Windows</div><h1>Sync Myfxbook week</h1></div>
+
+  <section class="card" id="received" hidden>
+    <h2 id="recTitle"></h2>
+    <div id="recBody" class="hint"></div>
+    <div id="tokenBox" hidden>
+      <label class="form" style="gap:4px"><span style="font-size:12px;font-weight:600;color:var(--muted)">GitHub key for this app (one-time on this browser)</span>
+        <input id="token" type="password" autocomplete="off" placeholder="github_pat_…" style="height:44px;font-size:16px"></label>
+      <div class="hint">Saved only in this browser. See "One-time setup" below to make one.</div>
+    </div>
+    <button class="btn primary big" id="sendBtn" type="button">Send week to the app</button>
+    <div id="status" aria-live="polite"></div>
+  </section>
+
+  <section class="card">
+    <h2>Every Sunday</h2>
+    <ol>
+      <li>Open the Myfxbook calendar in your browser (Safari on iPhone, Chrome on the Fold): <a href="https://www.myfxbook.com/forex-economic-calendar" target="_blank" rel="noopener">myfxbook.com/forex-economic-calendar</a>. Make sure it shows <b>this week</b>.</li>
+      <li>Run the <b>FX Sync</b> bookmark.<br><span class="hint">iPhone: tap the book icon, then FX Sync. Fold (Chrome): tap the address bar, type <b>FX Sync</b>, and tap the bookmark that appears (the one with the star).</span></li>
+      <li>This page opens. Tap <b>Send week to the app</b>. Every device shows the full week within about 2 minutes.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <details>
+      <summary>One-time setup on each phone</summary>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div><b>1. Save the FX Sync bookmark</b>
+          <ol>
+            <li>Tap <b>Copy bookmark code</b> below.</li>
+            <li><b>iPhone (Safari):</b> bookmark this page (Share → Add Bookmark), and name it <b>FX Sync</b>. Then open Bookmarks, tap Edit, tap FX Sync, clear the address, paste the code, and tap Done.</li>
+            <li><b>Fold (Chrome):</b> bookmark this page (⋮ → ☆), then ⋮ → Bookmarks, and edit the new bookmark. Name it <b>FX Sync</b>, replace the URL with the pasted code, and save.</li>
+          </ol>
+          <textarea id="code" readonly></textarea>
+          <button class="btn" id="copyBtn" type="button" style="height:44px">Copy bookmark code</button>
+        </div>
+        <div><b>2. Make a GitHub key (once; you can reuse it on both phones)</b>
+          <ol>
+            <li>On GitHub, go to <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Settings → Developer settings → Fine-grained tokens → Generate new token</a>.</li>
+            <li>Name it "FX Windows sync" and set an expiration (a year is fine).</li>
+            <li>Repository access: <b>Only select repositories</b> → <b>forex-trading-windows</b>.</li>
+            <li>Permissions → Repository permissions → <b>Contents: Read and write</b>. Leave everything else as is.</li>
+            <li>Generate the token, copy it, and paste it here the first time you sync. It can only change this one app.</li>
+          </ol>
+          <button class="btn" id="forgetBtn" type="button" style="height:44px">Forget the key saved in this browser</button>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <a class="btn big" href="./" style="text-decoration:none">Back to the app</a>
+</div>
+<script src="sync.js?v=4"></script>
+</body>
+</html>
