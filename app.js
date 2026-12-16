@@ -423,6 +423,12 @@ function manualRefresh() {
 }
 
 /* ---------- events ---------- */
+function goToday() {
+  const d = state.days.find((x) => x.isToday);
+  const el = d ? document.getElementById('day-' + d.i) : null;
+  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  else toast('Today isn\u2019t in this week\u2019s calendar yet.');
+}
 function selectRow(key) {
   state.selected = key;
   state.tab = 'event';
@@ -433,8 +439,9 @@ function selectRow(key) {
   else { openSheet(eventHtml(state.rows.get(key), true)); $('sheetBody').dataset.view = 'event'; }
 }
 document.addEventListener('click', (ev) => {
-  const t = ev.target.closest('[data-row],[data-day],[data-close],[data-how],#logoutBtn');
+  const t = ev.target.closest('[data-row],[data-day],[data-close],[data-how],[data-today],#logoutBtn');
   if (!t) return;
+  if (t.hasAttribute('data-today')) { goToday(); return; }
   if (t.dataset.row) selectRow(t.dataset.row);
   else if (t.dataset.day) document.getElementById('day-' + t.dataset.day)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   else if (t.hasAttribute('data-close')) { if (isWide()) { state.selected = null; render(); } else closeSheet(); }

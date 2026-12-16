@@ -12,7 +12,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="stylesheet" href="app.css?v=5">
+<link rel="stylesheet" href="app.css?v=6">
 </head>
 <body>
 <div class="app">
@@ -28,6 +28,7 @@
         <label class="tz">Time zone
           <select id="tzSelect"></select>
         </label>
+        <button class="btn today-btn" type="button" data-today>Go to today</button>
         <button class="btn" id="refreshBtn" type="button" aria-label="Refresh news">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg>
           <span>Refresh</span>
@@ -52,6 +53,8 @@
     </div>
 
     <section id="days" class="days"></section>
+
+    <div style="display:flex;justify-content:center"><button class="btn primary today-btn" style="height:44px;padding:0 20px" type="button" data-today>Go to today</button></div>
 
     <footer class="foot">
       <button class="linkbtn" id="howBtn" type="button">How windows work</button>
@@ -87,6 +90,6 @@
 
 <div class="toast" id="toast" role="status" hidden></div>
 
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>
