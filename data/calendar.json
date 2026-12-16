@@ -1,14 +1,94 @@
 {
- "updated": "2026-12-16T17:25:48Z",
+ "updated": "2026-12-16T17:46:42Z",
  "weekStart": "2026-12-13T13:30:00+00:00",
  "weekEnd": "2026-12-19T15:00:00+00:00",
  "mfbCoverage": {
-  "from": "2026-12-16",
-  "to": "2026-12-16"
+  "from": "2026-12-13",
+  "to": "2026-12-18"
  },
- "mfbSynced": null,
+ "mfbSynced": "2026-12-16T17:46:08.855Z",
  "errors": [],
  "events": [
+  {
+   "title": "Tankan Large Manufacturers Index",
+   "currency": "JPY",
+   "ff": null,
+   "mfb": {
+    "title": "Tankan Large Manufacturers Index",
+    "currency": "JPY",
+    "impact": "high",
+    "time": "2026-12-13T23:50:00Z",
+    "previous": "24",
+    "forecast": "26",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/japan/tankan-large-manufacturers-index"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "G20 Summit",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "G20 Summit",
+    "currency": "USD",
+    "impact": "high",
+    "time": "2026-12-14T00:00:00Z",
+    "previous": "",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/g20-summit"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Consumer Confidence",
+   "currency": "CHF",
+   "ff": null,
+   "mfb": {
+    "title": "Consumer Confidence",
+    "currency": "CHF",
+    "impact": "medium",
+    "time": "2026-12-14T08:00:00Z",
+    "previous": "-45",
+    "forecast": "-40",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/switzerland/consumer-confidence"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "New Yuan Loans",
+   "currency": "CNY",
+   "ff": null,
+   "mfb": {
+    "title": "New Yuan Loans",
+    "currency": "CNY",
+    "impact": "medium",
+    "time": "2026-12-14T09:00:00Z",
+    "previous": "-CNY100B",
+    "forecast": "CNY145B",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/china/new-yuan-loans"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "CPI Common YoY",
+   "currency": "CAD",
+   "ff": null,
+   "mfb": {
+    "title": "CPI Common YoY",
+    "currency": "CAD",
+    "impact": "high",
+    "time": "2026-12-14T13:30:00Z",
+    "previous": "2.5%",
+    "forecast": "2.6%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/canada/cpi-common-yoy"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
   {
    "title": "CPI m/m",
    "currency": "CAD",
@@ -21,7 +101,47 @@
     "previous": "0.2%",
     "url": "https://www.forexfactory.com/calendar?day=dec14.2026"
    },
-   "mfb": null,
+   "mfb": {
+    "title": "Inflation Rate MoM",
+    "currency": "CAD",
+    "impact": "medium",
+    "time": "2026-12-14T13:30:00Z",
+    "previous": "0.2%",
+    "forecast": "-0.4%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/canada/inflation-rate-mom"
+   },
+   "timeConflict": false,
+   "impactConflict": true
+  },
+  {
+   "title": "Core Inflation Rate YoY",
+   "currency": "CAD",
+   "ff": null,
+   "mfb": {
+    "title": "Core Inflation Rate YoY",
+    "currency": "CAD",
+    "impact": "medium",
+    "time": "2026-12-14T13:30:00Z",
+    "previous": "2%",
+    "forecast": "1.9%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/canada/core-inflation-rate-yoy"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Inflation Rate YoY",
+   "currency": "CAD",
+   "ff": null,
+   "mfb": {
+    "title": "Inflation Rate YoY",
+    "currency": "CAD",
+    "impact": "high",
+    "time": "2026-12-14T13:30:00Z",
+    "previous": "3.1%",
+    "forecast": "2.6%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/canada/inflation-rate-yoy"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -37,7 +157,15 @@
     "previous": "2.0%",
     "url": "https://www.forexfactory.com/calendar?day=dec14.2026"
    },
-   "mfb": null,
+   "mfb": {
+    "title": "CPI Median YoY",
+    "currency": "CAD",
+    "impact": "high",
+    "time": "2026-12-14T13:30:00Z",
+    "previous": "2%",
+    "forecast": "2.1%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/canada/cpi-median-yoy"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -53,7 +181,207 @@
     "previous": "1.8%",
     "url": "https://www.forexfactory.com/calendar?day=dec14.2026"
    },
-   "mfb": null,
+   "mfb": {
+    "title": "CPI Trimmed-Mean YoY",
+    "currency": "CAD",
+    "impact": "high",
+    "time": "2026-12-14T13:30:00Z",
+    "previous": "1.8%",
+    "forecast": "1.9%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/canada/cpi-trimmed-mean-yoy"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Fed Musalem Speech",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Fed Musalem Speech",
+    "currency": "USD",
+    "impact": "medium",
+    "time": "2026-12-14T13:30:00Z",
+    "previous": "",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/fed-musalem-speech"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "RBA Kent Speech",
+   "currency": "AUD",
+   "ff": null,
+   "mfb": {
+    "title": "RBA Kent Speech",
+    "currency": "AUD",
+    "impact": "medium",
+    "time": "2026-12-14T22:30:00Z",
+    "previous": "",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/australia/rba-kent-speech"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Westpac Consumer Confidence Change",
+   "currency": "AUD",
+   "ff": null,
+   "mfb": {
+    "title": "Westpac Consumer Confidence Change",
+    "currency": "AUD",
+    "impact": "high",
+    "time": "2026-12-14T23:30:00Z",
+    "previous": "-2.7%",
+    "forecast": "0.5%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/australia/westpac-consumer-confidence-change"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Westpac Consumer Confidence Index",
+   "currency": "AUD",
+   "ff": null,
+   "mfb": {
+    "title": "Westpac Consumer Confidence Index",
+    "currency": "AUD",
+    "impact": "medium",
+    "time": "2026-12-14T23:30:00Z",
+    "previous": "78.2",
+    "forecast": "78.6",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/australia/westpac-consumer-confidence-index"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "G20 Summit",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "G20 Summit",
+    "currency": "USD",
+    "impact": "high",
+    "time": "2026-12-15T00:00:00Z",
+    "previous": "",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/g20-summit"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "House Price Index YoY",
+   "currency": "CNY",
+   "ff": null,
+   "mfb": {
+    "title": "House Price Index YoY",
+    "currency": "CNY",
+    "impact": "medium",
+    "time": "2026-12-15T01:30:00Z",
+    "previous": "-2.4%",
+    "forecast": "-2.1%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/china/house-price-index-yoy"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Fixed Asset Investment (YTD) YoY",
+   "currency": "CNY",
+   "ff": null,
+   "mfb": {
+    "title": "Fixed Asset Investment (YTD) YoY",
+    "currency": "CNY",
+    "impact": "medium",
+    "time": "2026-12-15T02:00:00Z",
+    "previous": "-8.1%",
+    "forecast": "-8.3%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/china/fixed-asset-investment-ytd-yoy"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Industrial Production YoY",
+   "currency": "CNY",
+   "ff": null,
+   "mfb": {
+    "title": "Industrial Production YoY",
+    "currency": "CNY",
+    "impact": "high",
+    "time": "2026-12-15T02:00:00Z",
+    "previous": "4.8%",
+    "forecast": "5%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/china/industrial-production-yoy"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Retail Sales YoY",
+   "currency": "CNY",
+   "ff": null,
+   "mfb": {
+    "title": "Retail Sales YoY",
+    "currency": "CNY",
+    "impact": "high",
+    "time": "2026-12-15T02:00:00Z",
+    "previous": "0.4%",
+    "forecast": "0.7%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/china/retail-sales-yoy"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Unemployment Rate",
+   "currency": "CNY",
+   "ff": null,
+   "mfb": {
+    "title": "Unemployment Rate",
+    "currency": "CNY",
+    "impact": "high",
+    "time": "2026-12-15T02:00:00Z",
+    "previous": "5.1%",
+    "forecast": "5.1%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/china/unemployment-rate"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "German Wholesale Prices MoM",
+   "currency": "EUR",
+   "ff": null,
+   "mfb": {
+    "title": "German Wholesale Prices MoM",
+    "currency": "EUR",
+    "impact": "medium",
+    "time": "2026-12-15T07:00:00Z",
+    "previous": "0.4%",
+    "forecast": "0.5%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/germany/wholesale-prices-mom"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "German Wholesale Prices YoY",
+   "currency": "EUR",
+   "ff": null,
+   "mfb": {
+    "title": "German Wholesale Prices YoY",
+    "currency": "EUR",
+    "impact": "medium",
+    "time": "2026-12-15T07:00:00Z",
+    "previous": "8.8%",
+    "forecast": "9%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/germany/wholesale-prices-yoy"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -74,6 +402,38 @@
    "impactConflict": false
   },
   {
+   "title": "Average Earnings incl. Bonus (3Mo/Yr)",
+   "currency": "GBP",
+   "ff": null,
+   "mfb": {
+    "title": "Average Earnings incl. Bonus (3Mo/Yr)",
+    "currency": "GBP",
+    "impact": "medium",
+    "time": "2026-12-15T07:00:00Z",
+    "previous": "3.7%",
+    "forecast": "3.4%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/average-earnings-incl-bonus-3mo-yr"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Employment Change",
+   "currency": "GBP",
+   "ff": null,
+   "mfb": {
+    "title": "Employment Change",
+    "currency": "GBP",
+    "impact": "high",
+    "time": "2026-12-15T07:00:00Z",
+    "previous": "156K",
+    "forecast": "165K",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/employment-change"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
    "title": "Unemployment Rate",
    "currency": "GBP",
    "ff": {
@@ -85,7 +445,111 @@
     "previous": "4.6%",
     "url": "https://www.forexfactory.com/calendar?day=dec15.2026"
    },
-   "mfb": null,
+   "mfb": {
+    "title": "Unemployment Rate",
+    "currency": "GBP",
+    "impact": "high",
+    "time": "2026-12-15T07:00:00Z",
+    "previous": "4.6%",
+    "forecast": "4.6%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/unemployment-rate"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "German ZEW Economic Sentiment Index",
+   "currency": "EUR",
+   "ff": null,
+   "mfb": {
+    "title": "German ZEW Economic Sentiment Index",
+    "currency": "EUR",
+    "impact": "high",
+    "time": "2026-12-15T10:00:00Z",
+    "previous": "35.6",
+    "forecast": "31",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/germany/zew-economic-sentiment-index"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Industrial Production MoM",
+   "currency": "EUR",
+   "ff": null,
+   "mfb": {
+    "title": "Industrial Production MoM",
+    "currency": "EUR",
+    "impact": "medium",
+    "time": "2026-12-15T10:00:00Z",
+    "previous": "0.3%",
+    "forecast": "-0.1%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/euro-area/industrial-production-mom"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "ZEW Economic Sentiment Index",
+   "currency": "EUR",
+   "ff": null,
+   "mfb": {
+    "title": "ZEW Economic Sentiment Index",
+    "currency": "EUR",
+    "impact": "medium",
+    "time": "2026-12-15T10:00:00Z",
+    "previous": "26.5",
+    "forecast": "23.3",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/euro-area/zew-economic-sentiment-index"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Spanish Consumer Confidence",
+   "currency": "EUR",
+   "ff": null,
+   "mfb": {
+    "title": "Spanish Consumer Confidence",
+    "currency": "EUR",
+    "impact": "medium",
+    "time": "2026-12-15T11:00:00Z",
+    "previous": "65.5",
+    "forecast": "82",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/spain/consumer-confidence"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Housing Starts",
+   "currency": "CAD",
+   "ff": null,
+   "mfb": {
+    "title": "Housing Starts",
+    "currency": "CAD",
+    "impact": "medium",
+    "time": "2026-12-15T13:15:00Z",
+    "previous": "243.4K",
+    "forecast": "247.5K",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/canada/housing-starts"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "ADP Employment Change Weekly",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "ADP Employment Change Weekly",
+    "currency": "USD",
+    "impact": "high",
+    "time": "2026-12-15T13:15:00Z",
+    "previous": "12K",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/adp-employment-change-weekly"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -101,7 +565,31 @@
     "previous": "0.3%",
     "url": "https://www.forexfactory.com/calendar?day=dec15.2026"
    },
-   "mfb": null,
+   "mfb": {
+    "title": "Core PPI MoM",
+    "currency": "USD",
+    "impact": "medium",
+    "time": "2026-12-15T13:30:00Z",
+    "previous": "0%",
+    "forecast": "0.2%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/core-ppi-mom"
+   },
+   "timeConflict": false,
+   "impactConflict": true
+  },
+  {
+   "title": "NY Empire State Manufacturing Index",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "NY Empire State Manufacturing Index",
+    "currency": "USD",
+    "impact": "high",
+    "time": "2026-12-15T13:30:00Z",
+    "previous": "7.8",
+    "forecast": "9.5",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/ny-empire-state-manufacturing-index"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -117,7 +605,47 @@
     "previous": "0.3%",
     "url": "https://www.forexfactory.com/calendar?day=dec15.2026"
    },
-   "mfb": null,
+   "mfb": {
+    "title": "PPI MoM",
+    "currency": "USD",
+    "impact": "high",
+    "time": "2026-12-15T13:30:00Z",
+    "previous": "0.1%",
+    "forecast": "-0.2%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/ppi-mom"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Fed Bowman Speech",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Fed Bowman Speech",
+    "currency": "USD",
+    "impact": "medium",
+    "time": "2026-12-15T15:00:00Z",
+    "previous": "",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/fed-bowman-speech"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Fed Williams Speech",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Fed Williams Speech",
+    "currency": "USD",
+    "impact": "medium",
+    "time": "2026-12-15T18:15:00Z",
+    "previous": "",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/fed-williams-speech"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -134,6 +662,118 @@
     "url": "https://www.forexfactory.com/calendar?day=dec15.2026"
    },
    "mfb": null,
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Net Long-term TIC Flows",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Net Long-term TIC Flows",
+    "currency": "USD",
+    "impact": "medium",
+    "time": "2026-12-15T21:00:00Z",
+    "previous": "$160.1B",
+    "forecast": "$164B",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/net-long-term-tic-flows"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Current Account",
+   "currency": "NZD",
+   "ff": null,
+   "mfb": {
+    "title": "Current Account",
+    "currency": "NZD",
+    "impact": "medium",
+    "time": "2026-12-15T21:45:00Z",
+    "previous": "-NZ$1.84B",
+    "forecast": "-NZ$9.5B",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/new-zealand/current-account"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "API Crude Oil Stock Change",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "API Crude Oil Stock Change",
+    "currency": "USD",
+    "impact": "medium",
+    "time": "2026-12-15T21:50:00Z",
+    "previous": "2.231M",
+    "forecast": "0.5M",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/api-crude-oil-stock-change"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Balance of Trade",
+   "currency": "JPY",
+   "ff": null,
+   "mfb": {
+    "title": "Balance of Trade",
+    "currency": "JPY",
+    "impact": "high",
+    "time": "2026-12-15T23:50:00Z",
+    "previous": "-\u00a5480.7B",
+    "forecast": "-\u00a5602.1B",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/japan/balance-of-trade"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Exports YoY",
+   "currency": "JPY",
+   "ff": null,
+   "mfb": {
+    "title": "Exports YoY",
+    "currency": "JPY",
+    "impact": "medium",
+    "time": "2026-12-15T23:50:00Z",
+    "previous": "20.5%",
+    "forecast": "15.1%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/japan/exports-yoy"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Machinery Orders MoM",
+   "currency": "JPY",
+   "ff": null,
+   "mfb": {
+    "title": "Machinery Orders MoM",
+    "currency": "JPY",
+    "impact": "medium",
+    "time": "2026-12-15T23:50:00Z",
+    "previous": "-0.3%",
+    "forecast": "1.3%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/japan/machinery-orders-mom"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Machinery Orders YoY",
+   "currency": "JPY",
+   "ff": null,
+   "mfb": {
+    "title": "Machinery Orders YoY",
+    "currency": "JPY",
+    "impact": "medium",
+    "time": "2026-12-15T23:50:00Z",
+    "previous": "13.4%",
+    "forecast": "9.5%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/japan/machinery-orders-yoy"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -629,7 +1269,31 @@
     "previous": "-43.5K",
     "url": "https://www.forexfactory.com/calendar?day=dec16.2026"
    },
-   "mfb": null,
+   "mfb": {
+    "title": "Employment Change",
+    "currency": "AUD",
+    "impact": "high",
+    "time": "2026-12-17T00:30:00Z",
+    "previous": "-43.5K",
+    "forecast": "25K",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/australia/employment-change"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Full Time Employment Chg",
+   "currency": "AUD",
+   "ff": null,
+   "mfb": {
+    "title": "Full Time Employment Chg",
+    "currency": "AUD",
+    "impact": "medium",
+    "time": "2026-12-17T00:30:00Z",
+    "previous": "-2.9",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/australia/full-time-employment-chg"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -645,7 +1309,111 @@
     "previous": "4.9%",
     "url": "https://www.forexfactory.com/calendar?day=dec16.2026"
    },
-   "mfb": null,
+   "mfb": {
+    "title": "Unemployment Rate",
+    "currency": "AUD",
+    "impact": "high",
+    "time": "2026-12-17T00:30:00Z",
+    "previous": "4.9%",
+    "forecast": "4.9%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/australia/unemployment-rate"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Unemployment Rate",
+   "currency": "EUR",
+   "ff": null,
+   "mfb": {
+    "title": "Unemployment Rate",
+    "currency": "EUR",
+    "impact": "medium",
+    "time": "2026-12-17T05:30:00Z",
+    "previous": "4%",
+    "forecast": "4%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/netherlands/unemployment-rate"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Balance of Trade",
+   "currency": "CHF",
+   "ff": null,
+   "mfb": {
+    "title": "Balance of Trade",
+    "currency": "CHF",
+    "impact": "medium",
+    "time": "2026-12-17T07:00:00Z",
+    "previous": "CHF3.2B",
+    "forecast": "CHF3.5B",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/switzerland/balance-of-trade"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "French Business Confidence",
+   "currency": "EUR",
+   "ff": null,
+   "mfb": {
+    "title": "French Business Confidence",
+    "currency": "EUR",
+    "impact": "medium",
+    "time": "2026-12-17T07:45:00Z",
+    "previous": "104",
+    "forecast": "104",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/france/business-confidence"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "FDI (YTD) YoY",
+   "currency": "CNY",
+   "ff": null,
+   "mfb": {
+    "title": "FDI (YTD) YoY",
+    "currency": "CNY",
+    "impact": "medium",
+    "time": "2026-12-17T09:00:00Z",
+    "previous": "-2.4%",
+    "forecast": "-2.8%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/china/fdi-ytd-yoy"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "German Ifo Business Climate",
+   "currency": "EUR",
+   "ff": null,
+   "mfb": {
+    "title": "German Ifo Business Climate",
+    "currency": "EUR",
+    "impact": "high",
+    "time": "2026-12-17T09:00:00Z",
+    "previous": "90.6",
+    "forecast": "90.7",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/germany/ifo-business-climate"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "CPI",
+   "currency": "EUR",
+   "ff": null,
+   "mfb": {
+    "title": "CPI",
+    "currency": "EUR",
+    "impact": "high",
+    "time": "2026-12-17T10:00:00Z",
+    "previous": "104.8",
+    "forecast": "104.15",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/euro-area/cpi"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -662,6 +1430,70 @@
     "url": "https://www.forexfactory.com/calendar?day=dec17.2026"
    },
    "mfb": null,
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "BoE MPC Vote Cut",
+   "currency": "GBP",
+   "ff": null,
+   "mfb": {
+    "title": "BoE MPC Vote Cut",
+    "currency": "GBP",
+    "impact": "medium",
+    "time": "2026-12-17T12:00:00Z",
+    "previous": "9",
+    "forecast": "9",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/boe-mpc-vote-cut"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "BoE MPC Vote Hike",
+   "currency": "GBP",
+   "ff": null,
+   "mfb": {
+    "title": "BoE MPC Vote Hike",
+    "currency": "GBP",
+    "impact": "medium",
+    "time": "2026-12-17T12:00:00Z",
+    "previous": "99",
+    "forecast": "59",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/boe-mpc-vote-hike"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "BoE MPC Vote Unchanged",
+   "currency": "GBP",
+   "ff": null,
+   "mfb": {
+    "title": "BoE MPC Vote Unchanged",
+    "currency": "GBP",
+    "impact": "medium",
+    "time": "2026-12-17T12:00:00Z",
+    "previous": "9",
+    "forecast": "49",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/boe-mpc-vote-unchanged"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "MPC Meeting Minutes",
+   "currency": "GBP",
+   "ff": null,
+   "mfb": {
+    "title": "MPC Meeting Minutes",
+    "currency": "GBP",
+    "impact": "medium",
+    "time": "2026-12-17T12:00:00Z",
+    "previous": "",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/mpc-meeting-minutes"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -709,7 +1541,31 @@
     "previous": "4.00%",
     "url": "https://www.forexfactory.com/calendar?day=dec17.2026"
    },
-   "mfb": null,
+   "mfb": {
+    "title": "BoE Interest Rate Decision",
+    "currency": "GBP",
+    "impact": "high",
+    "time": "2026-12-17T12:00:00Z",
+    "previous": "4%",
+    "forecast": "4.25%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/boe-interest-rate-decision"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Deposit Facility Rate",
+   "currency": "EUR",
+   "ff": null,
+   "mfb": {
+    "title": "Deposit Facility Rate",
+    "currency": "EUR",
+    "impact": "high",
+    "time": "2026-12-17T13:15:00Z",
+    "previous": "2.5%",
+    "forecast": "2.75%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/euro-area/deposit-facility-rate"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -725,7 +1581,15 @@
     "previous": "2.65%",
     "url": "https://www.forexfactory.com/calendar?day=dec17.2026"
    },
-   "mfb": null,
+   "mfb": {
+    "title": "ECB Interest Rate Decision",
+    "currency": "EUR",
+    "impact": "high",
+    "time": "2026-12-17T13:15:00Z",
+    "previous": "2.65%",
+    "forecast": "2.9%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/euro-area/ecb-interest-rate-decision"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -741,7 +1605,175 @@
     "previous": "",
     "url": "https://www.forexfactory.com/calendar?day=dec17.2026"
    },
-   "mfb": null,
+   "mfb": {
+    "title": "ECB Monetary Policy Statement",
+    "currency": "EUR",
+    "impact": "medium",
+    "time": "2026-12-17T13:15:00Z",
+    "previous": "",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/euro-area/ecb-monetary-policy-statement"
+   },
+   "timeConflict": false,
+   "impactConflict": true
+  },
+  {
+   "title": "New Housing Price Index MoM",
+   "currency": "CAD",
+   "ff": null,
+   "mfb": {
+    "title": "New Housing Price Index MoM",
+    "currency": "CAD",
+    "impact": "medium",
+    "time": "2026-12-17T13:30:00Z",
+    "previous": "-0.2%",
+    "forecast": "-0.1%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/canada/new-housing-price-index-mom"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Building Permits",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Building Permits",
+    "currency": "USD",
+    "impact": "high",
+    "time": "2026-12-17T13:30:00Z",
+    "previous": "1.297M",
+    "forecast": "1.315M",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/building-permits"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Building Permits MoM",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Building Permits MoM",
+    "currency": "USD",
+    "impact": "medium",
+    "time": "2026-12-17T13:30:00Z",
+    "previous": "-7.2%",
+    "forecast": "0.9%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/building-permits-mom"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Continuing Jobless Claims",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Continuing Jobless Claims",
+    "currency": "USD",
+    "impact": "high",
+    "time": "2026-12-17T13:30:00Z",
+    "previous": "1661K",
+    "forecast": "1673K",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/continuing-jobless-claims"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Export Prices MoM",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Export Prices MoM",
+    "currency": "USD",
+    "impact": "medium",
+    "time": "2026-12-17T13:30:00Z",
+    "previous": "1.1%",
+    "forecast": "-0.8%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/export-prices-mom"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Housing Starts",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Housing Starts",
+    "currency": "USD",
+    "impact": "high",
+    "time": "2026-12-17T13:30:00Z",
+    "previous": "1.309M",
+    "forecast": "1.255M",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/housing-starts"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Housing Starts MoM",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Housing Starts MoM",
+    "currency": "USD",
+    "impact": "medium",
+    "time": "2026-12-17T13:30:00Z",
+    "previous": "9.9%",
+    "forecast": "-2.2%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/housing-starts-mom"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Import Prices MoM",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Import Prices MoM",
+    "currency": "USD",
+    "impact": "medium",
+    "time": "2026-12-17T13:30:00Z",
+    "previous": "1.1%",
+    "forecast": "-0.4%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/import-prices-mom"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Initial Jobless Claims",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Initial Jobless Claims",
+    "currency": "USD",
+    "impact": "high",
+    "time": "2026-12-17T13:30:00Z",
+    "previous": "193K",
+    "forecast": "194K",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/initial-jobless-claims"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Jobless Claims 4-week Average",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Jobless Claims 4-week Average",
+    "currency": "USD",
+    "impact": "high",
+    "time": "2026-12-17T13:30:00Z",
+    "previous": "191.75K",
+    "forecast": "189K",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/jobless-claims-4-week-average"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -757,7 +1789,15 @@
     "previous": "6.3",
     "url": "https://www.forexfactory.com/calendar?day=dec17.2026"
    },
-   "mfb": null,
+   "mfb": {
+    "title": "Philadelphia Fed Manufacturing Index",
+    "currency": "USD",
+    "impact": "medium",
+    "time": "2026-12-17T13:30:00Z",
+    "previous": "6.3",
+    "forecast": "12",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/philadelphia-fed-manufacturing-index"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -773,7 +1813,159 @@
     "previous": "",
     "url": "https://www.forexfactory.com/calendar?day=dec17.2026"
    },
-   "mfb": null,
+   "mfb": {
+    "title": "ECB Press Conference",
+    "currency": "EUR",
+    "impact": "high",
+    "time": "2026-12-17T13:45:00Z",
+    "previous": "",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/euro-area/ecb-press-conference"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "ECB Staff Macroeconomic Projections",
+   "currency": "EUR",
+   "ff": null,
+   "mfb": {
+    "title": "ECB Staff Macroeconomic Projections",
+    "currency": "EUR",
+    "impact": "medium",
+    "time": "2026-12-17T14:45:00Z",
+    "previous": "",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/euro-area/ecb-staff-macroeconomic-projections"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Pending Home Sales MoM",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Pending Home Sales MoM",
+    "currency": "USD",
+    "impact": "medium",
+    "time": "2026-12-17T15:00:00Z",
+    "previous": "-4.7%",
+    "forecast": "0.3%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/pending-home-sales-mom"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Pending Home Sales YoY",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Pending Home Sales YoY",
+    "currency": "USD",
+    "impact": "medium",
+    "time": "2026-12-17T15:00:00Z",
+    "previous": "-16.7%",
+    "forecast": "-18%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/pending-home-sales-yoy"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Atlanta Fed GDPNow",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Atlanta Fed GDPNow",
+    "currency": "USD",
+    "impact": "medium",
+    "time": "2026-12-17T16:00:00Z",
+    "previous": "",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/atlanta-fed-gdpnow"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Balance of Trade",
+   "currency": "NZD",
+   "ff": null,
+   "mfb": {
+    "title": "Balance of Trade",
+    "currency": "NZD",
+    "impact": "medium",
+    "time": "2026-12-17T21:45:00Z",
+    "previous": "-NZ$2.772B",
+    "forecast": "-NZ$1.63B",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/new-zealand/balance-of-trade"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Core Inflation Rate YoY",
+   "currency": "JPY",
+   "ff": null,
+   "mfb": {
+    "title": "Core Inflation Rate YoY",
+    "currency": "JPY",
+    "impact": "medium",
+    "time": "2026-12-17T23:30:00Z",
+    "previous": "2.2%",
+    "forecast": "2.6%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/japan/core-inflation-rate-yoy"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Inflation Rate YoY",
+   "currency": "JPY",
+   "ff": null,
+   "mfb": {
+    "title": "Inflation Rate YoY",
+    "currency": "JPY",
+    "impact": "high",
+    "time": "2026-12-17T23:30:00Z",
+    "previous": "2.3%",
+    "forecast": "2.4%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/japan/inflation-rate-yoy"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "ANZ Business Confidence",
+   "currency": "NZD",
+   "ff": null,
+   "mfb": {
+    "title": "ANZ Business Confidence",
+    "currency": "NZD",
+    "impact": "medium",
+    "time": "2026-12-18T00:00:00Z",
+    "previous": "57",
+    "forecast": "58",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/new-zealand/anz-business-confidence"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "GfK Consumer Confidence",
+   "currency": "GBP",
+   "ff": null,
+   "mfb": {
+    "title": "GfK Consumer Confidence",
+    "currency": "GBP",
+    "impact": "medium",
+    "time": "2026-12-18T00:01:00Z",
+    "previous": "-22",
+    "forecast": "-21",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/gfk-consumer-confidence"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -789,8 +1981,16 @@
     "previous": "<1.25%",
     "url": "https://www.forexfactory.com/calendar?day=dec17.2026"
    },
-   "mfb": null,
-   "timeConflict": false,
+   "mfb": {
+    "title": "BoJ Interest Rate Decision",
+    "currency": "JPY",
+    "impact": "high",
+    "time": "2026-12-18T03:00:00Z",
+    "previous": "1.25%",
+    "forecast": "1.5%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/japan/boj-interest-rate-decision"
+   },
+   "timeConflict": true,
    "impactConflict": false
   },
   {
@@ -805,9 +2005,17 @@
     "previous": "",
     "url": "https://www.forexfactory.com/calendar?day=dec17.2026"
    },
-   "mfb": null,
-   "timeConflict": false,
-   "impactConflict": false
+   "mfb": {
+    "title": "BoJ Monetary Policy Statement",
+    "currency": "JPY",
+    "impact": "medium",
+    "time": "2026-12-18T03:00:00Z",
+    "previous": "",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/japan/boj-monetary-policy-statement"
+   },
+   "timeConflict": true,
+   "impactConflict": true
   },
   {
    "title": "BOJ Press Conference",
@@ -821,7 +2029,95 @@
     "previous": "",
     "url": "https://www.forexfactory.com/calendar?day=dec18.2026"
    },
-   "mfb": null,
+   "mfb": {
+    "title": "BoJ Press Conference",
+    "currency": "JPY",
+    "impact": "medium",
+    "time": "2026-12-18T06:30:00Z",
+    "previous": "",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/japan/boj-press-conference"
+   },
+   "timeConflict": false,
+   "impactConflict": true
+  },
+  {
+   "title": "German GfK Consumer Confidence",
+   "currency": "EUR",
+   "ff": null,
+   "mfb": {
+    "title": "German GfK Consumer Confidence",
+    "currency": "EUR",
+    "impact": "high",
+    "time": "2026-12-18T07:00:00Z",
+    "previous": "-30.2",
+    "forecast": "-29.3",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/germany/gfk-consumer-confidence"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "German PPI YoY",
+   "currency": "EUR",
+   "ff": null,
+   "mfb": {
+    "title": "German PPI YoY",
+    "currency": "EUR",
+    "impact": "medium",
+    "time": "2026-12-18T07:00:00Z",
+    "previous": "8.1%",
+    "forecast": "8.1%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/germany/ppi-yoy"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Retail Sales YoY",
+   "currency": "GBP",
+   "ff": null,
+   "mfb": {
+    "title": "Retail Sales YoY",
+    "currency": "GBP",
+    "impact": "high",
+    "time": "2026-12-18T07:00:00Z",
+    "previous": "2.3%",
+    "forecast": "2.4%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/retail-sales-yoy"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Retail Sales ex Fuel MoM",
+   "currency": "GBP",
+   "ff": null,
+   "mfb": {
+    "title": "Retail Sales ex Fuel MoM",
+    "currency": "GBP",
+    "impact": "high",
+    "time": "2026-12-18T07:00:00Z",
+    "previous": "0.9%",
+    "forecast": "-0.5%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/retail-sales-ex-fuel-mom"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Retail Sales ex Fuel YoY",
+   "currency": "GBP",
+   "ff": null,
+   "mfb": {
+    "title": "Retail Sales ex Fuel YoY",
+    "currency": "GBP",
+    "impact": "high",
+    "time": "2026-12-18T07:00:00Z",
+    "previous": "2.5%",
+    "forecast": "2.6%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/retail-sales-ex-fuel-yoy"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -837,7 +2133,47 @@
     "previous": "0.7%",
     "url": "https://www.forexfactory.com/calendar?day=dec18.2026"
    },
-   "mfb": null,
+   "mfb": {
+    "title": "Retail Sales MoM",
+    "currency": "GBP",
+    "impact": "high",
+    "time": "2026-12-18T07:00:00Z",
+    "previous": "0.7%",
+    "forecast": "-0.3%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/retail-sales-mom"
+   },
+   "timeConflict": false,
+   "impactConflict": true
+  },
+  {
+   "title": "ECB Survey of Monetary Analysts",
+   "currency": "EUR",
+   "ff": null,
+   "mfb": {
+    "title": "ECB Survey of Monetary Analysts",
+    "currency": "EUR",
+    "impact": "medium",
+    "time": "2026-12-18T09:00:00Z",
+    "previous": "",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/euro-area/ecb-survey-of-monetary-analysts"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "CBI Industrial Trends Orders",
+   "currency": "GBP",
+   "ff": null,
+   "mfb": {
+    "title": "CBI Industrial Trends Orders",
+    "currency": "GBP",
+    "impact": "medium",
+    "time": "2026-12-18T11:00:00Z",
+    "previous": "-12",
+    "forecast": "-13",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/cbi-industrial-trends-orders"
+   },
    "timeConflict": false,
    "impactConflict": false
   },
@@ -858,6 +2194,70 @@
    "impactConflict": false
   },
   {
+   "title": "Retail Sales Ex Autos MoM",
+   "currency": "CAD",
+   "ff": null,
+   "mfb": {
+    "title": "Retail Sales Ex Autos MoM",
+    "currency": "CAD",
+    "impact": "high",
+    "time": "2026-12-18T13:30:00Z",
+    "previous": "1%",
+    "forecast": "-0.9%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/canada/retail-sales-ex-autos-mom"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Retail Sales MoM",
+   "currency": "CAD",
+   "ff": null,
+   "mfb": {
+    "title": "Retail Sales MoM",
+    "currency": "CAD",
+    "impact": "high",
+    "time": "2026-12-18T13:30:00Z",
+    "previous": "",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/canada/retail-sales-mom"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Retail Sales YoY",
+   "currency": "CAD",
+   "ff": null,
+   "mfb": {
+    "title": "Retail Sales YoY",
+    "currency": "CAD",
+    "impact": "high",
+    "time": "2026-12-18T13:30:00Z",
+    "previous": "7.5%",
+    "forecast": "5.8%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/canada/retail-sales-yoy"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Current Account",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Current Account",
+    "currency": "USD",
+    "impact": "medium",
+    "time": "2026-12-18T13:30:00Z",
+    "previous": "-$246B",
+    "forecast": "-$325B",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/current-account"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
    "title": "Revised UoM Consumer Sentiment",
    "currency": "USD",
    "ff": {
@@ -869,9 +2269,17 @@
     "previous": "55.7",
     "url": "https://www.forexfactory.com/calendar?day=dec18.2026"
    },
-   "mfb": null,
+   "mfb": {
+    "title": "Michigan Consumer Sentiment",
+    "currency": "USD",
+    "impact": "high",
+    "time": "2026-12-18T15:00:00Z",
+    "previous": "51.5",
+    "forecast": "55.8",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/michigan-consumer-sentiment"
+   },
    "timeConflict": false,
-   "impactConflict": false
+   "impactConflict": true
   },
   {
    "title": "Revised UoM Inflation Expectations",
