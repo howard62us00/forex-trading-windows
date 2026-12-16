@@ -22,6 +22,7 @@
         <div class="eyebrow">Trading windows</div>
         <h1 id="weekTitle">Loading this week…</h1>
         <div class="updated" id="updated"></div>
+        <div class="refreshed" id="refreshed" aria-live="polite"></div>
       </div>
       <div class="controls">
         <label class="tz">Time zone
@@ -81,6 +82,8 @@
     <div class="modal-actions" id="modalActions"></div>
   </div>
 </div>
+
+<div class="toast" id="toast" role="status" hidden></div>
 
 <script src="app.js"></script>
 </body>

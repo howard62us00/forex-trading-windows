@@ -150,6 +150,7 @@ function render() {
   const first = days[0], last = days[6];
   $('weekTitle').textContent = `Week of ${first.label} – ${last.label}, ${last.p.y}`;
   const upd = state.data.updated ? new Date(state.data.updated) : null;
+  showRefreshed();
   $('updated').textContent = upd ? `News updated ${upd.toLocaleString('en-US', { timeZone: state.tz, weekday: 'short', hour: 'numeric', minute: '2-digit' })} · times shown in ${zoneLabel(state.tz)}` : '';
 
   const notes = [];
@@ -374,6 +375,25 @@ async function refreshAll(manual) {
   try { await loadData(); } catch (err) { $('notice').hidden = false; $('notice').textContent = err.message + '. Showing the last saved copy if there is one.'; }
   await loadSentiment();
   btn.classList.remove('spin');
+  state.lastRefresh = Date.now();
+  showRefreshed();
+  if (manual) toast(`Refreshed ${fmtStamp(state.lastRefresh)}`);
+}
+function fmtStamp(ms) {
+  const d = new Date(ms);
+  const day = d.toLocaleDateString('en-US', { timeZone: state.tz, weekday: 'short', month: 'short', day: 'numeric' });
+  const t = d.toLocaleTimeString('en-US', { timeZone: state.tz, hour: 'numeric', minute: '2-digit', second: '2-digit' });
+  return `${day} at ${t}`;
+}
+function showRefreshed() {
+  if (state.lastRefresh) $('refreshed').textContent = `Refreshed ${fmtStamp(state.lastRefresh)}`;
+}
+let toastTimer;
+function toast(msg) {
+  const el = $('toast');
+  el.textContent = msg; el.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { el.hidden = true; }, 3500);
 }
 function manualRefresh() {
   const now = Date.now();
