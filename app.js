@@ -221,7 +221,7 @@ function render() {
 }
 
 function zoneLabel(z) { return (ZONES.find((x) => x[0] === z) || [z, z])[1]; }
-const isWide = () => window.matchMedia('(min-width: 900px)').matches;
+const isWide = () => window.matchMedia('(min-width: 760px)').matches;
 
 function eventHtml(r, closable) {
   if (!r) return `<div class="pb"><div class="hint">Tap any event in the calendar to see what each site says about it.</div>${howShort()}</div>`;
@@ -504,7 +504,7 @@ function showFilter() {
 }
 $('refreshBtn').onclick = manualRefresh;
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeSheet(); $('modalWrap').hidden = true; } });
-window.matchMedia('(min-width: 900px)').addEventListener('change', () => { closeSheet(); renderPanel(); });
+window.matchMedia('(min-width: 760px)').addEventListener('change', () => { closeSheet(); renderPanel(); });
 
 const sel = $('tzSelect');
 sel.innerHTML = ZONES.map(([z, l]) => `<option value="${z}">${l}</option>`).join('');
