@@ -1,5 +1,7 @@
 # Forex Trading Windows
 
+**Open the app: https://howard62us00.github.io/forex-trading-windows/**
+
 A small installable web app (PWA) that merges this week's medium and high-impact
 news from Forex Factory and Myfxbook and suggests a trading window for each day.
 
