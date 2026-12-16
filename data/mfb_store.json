@@ -1,0 +1,200 @@
+[
+ {
+  "title": "G20 Summit",
+  "currency": "USD",
+  "impact": "high",
+  "time": "2026-12-16T00:00:00Z",
+  "previous": "",
+  "forecast": "",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/g20-summit"
+ },
+ {
+  "title": "Inflation Rate MoM",
+  "currency": "GBP",
+  "impact": "medium",
+  "time": "2026-12-16T07:00:00Z",
+  "previous": "0.5%",
+  "forecast": "-0.1%",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/inflation-rate-mom"
+ },
+ {
+  "title": "Core Inflation Rate YoY",
+  "currency": "GBP",
+  "impact": "medium",
+  "time": "2026-12-16T07:00:00Z",
+  "previous": "2.8%",
+  "forecast": "2.9%",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/core-inflation-rate-yoy"
+ },
+ {
+  "title": "Inflation Rate YoY",
+  "currency": "GBP",
+  "impact": "high",
+  "time": "2026-12-16T07:00:00Z",
+  "previous": "3.6%",
+  "forecast": "3.7%",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/inflation-rate-yoy"
+ },
+ {
+  "title": "SECO Economic Forecasts",
+  "currency": "CHF",
+  "impact": "medium",
+  "time": "2026-12-16T08:00:00Z",
+  "previous": "",
+  "forecast": "",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/switzerland/seco-economic-forecasts"
+ },
+ {
+  "title": "Balance of Trade",
+  "currency": "EUR",
+  "impact": "medium",
+  "time": "2026-12-16T10:00:00Z",
+  "previous": "\u20ac-10.9B",
+  "forecast": "\u20ac-5.2B",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/euro-area/balance-of-trade"
+ },
+ {
+  "title": "Italian Balance of Trade",
+  "currency": "EUR",
+  "impact": "medium",
+  "time": "2026-12-16T10:00:00Z",
+  "previous": "\u20ac1.688B",
+  "forecast": "\u20ac3.2B",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/italy/balance-of-trade"
+ },
+ {
+  "title": "MBA 30-Year Mortgage Rate",
+  "currency": "USD",
+  "impact": "medium",
+  "time": "2026-12-16T12:00:00Z",
+  "previous": "7.35%",
+  "forecast": "",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/mba-30-year-mortgage-rate"
+ },
+ {
+  "title": "Retail Sales Ex Gas/Autos MoM",
+  "currency": "USD",
+  "impact": "high",
+  "time": "2026-12-16T13:30:00Z",
+  "previous": "0.4%",
+  "forecast": "0.2%",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/retail-sales-ex-gas-autos-mom"
+ },
+ {
+  "title": "Retail Sales YoY",
+  "currency": "USD",
+  "impact": "high",
+  "time": "2026-12-16T13:30:00Z",
+  "previous": "6.9%",
+  "forecast": "6.7%",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/retail-sales-yoy"
+ },
+ {
+  "title": "Retail Sales Ex Autos MoM",
+  "currency": "USD",
+  "impact": "high",
+  "time": "2026-12-16T13:30:00Z",
+  "previous": "0.6%",
+  "forecast": "-0.1%",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/retail-sales-ex-autos-mom"
+ },
+ {
+  "title": "Retail Sales MoM",
+  "currency": "USD",
+  "impact": "high",
+  "time": "2026-12-16T13:30:00Z",
+  "previous": "0.3%",
+  "forecast": "0.0%",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/retail-sales-mom"
+ },
+ {
+  "title": "Retail Sales Control Group MoM",
+  "currency": "USD",
+  "impact": "high",
+  "time": "2026-12-16T13:30:00Z",
+  "previous": "0.4%",
+  "forecast": "0.4%",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/retail-sales-control-group-mom"
+ },
+ {
+  "title": "Fed Bowman Speech",
+  "currency": "USD",
+  "impact": "medium",
+  "time": "2026-12-16T14:00:00Z",
+  "previous": "",
+  "forecast": "",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/fed-bowman-speech"
+ },
+ {
+  "title": "Industrial Production MoM",
+  "currency": "USD",
+  "impact": "medium",
+  "time": "2026-12-16T14:15:00Z",
+  "previous": "-0.4%",
+  "forecast": "0.1%",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/industrial-production-mom"
+ },
+ {
+  "title": "Business Inventories MoM",
+  "currency": "USD",
+  "impact": "medium",
+  "time": "2026-12-16T15:00:00Z",
+  "previous": "0.5%",
+  "forecast": "0.7%",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/business-inventories-mom"
+ },
+ {
+  "title": "NAHB Housing Market Index",
+  "currency": "USD",
+  "impact": "medium",
+  "time": "2026-12-16T15:00:00Z",
+  "previous": "25.0",
+  "forecast": "26.0",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/nahb-housing-market-index"
+ },
+ {
+  "title": "EIA Gasoline Stocks Change",
+  "currency": "USD",
+  "impact": "medium",
+  "time": "2026-12-16T15:30:00Z",
+  "previous": "4.42M",
+  "forecast": "2.3M",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/eia-gasoline-stocks-change"
+ },
+ {
+  "title": "EIA Crude Oil Stocks Change",
+  "currency": "USD",
+  "impact": "medium",
+  "time": "2026-12-16T15:30:00Z",
+  "previous": "2.362M",
+  "forecast": "0.5M",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/eia-crude-oil-stocks-change"
+ },
+ {
+  "title": "Atlanta Fed GDPNow",
+  "currency": "USD",
+  "impact": "medium",
+  "time": "2026-12-16T16:00:00Z",
+  "previous": "1.5%",
+  "forecast": "",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/atlanta-fed-gdpnow"
+ },
+ {
+  "title": "GDP Growth Rate YoY",
+  "currency": "NZD",
+  "impact": "medium",
+  "time": "2026-12-16T21:45:00Z",
+  "previous": "2.6%",
+  "forecast": "2.1%",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/new-zealand/gdp-growth-rate-yoy"
+ },
+ {
+  "title": "GDP Growth Rate QoQ",
+  "currency": "NZD",
+  "impact": "medium",
+  "time": "2026-12-16T21:45:00Z",
+  "previous": "0.2%",
+  "forecast": "0.5%",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/new-zealand/gdp-growth-rate-qoq"
+ }
+]
