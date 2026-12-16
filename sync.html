@@ -6,13 +6,14 @@
 <meta name="theme-color" content="#16202b">
 <title>Sync Myfxbook week · FX Windows</title>
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="app.css?v=4">
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<link rel="stylesheet" href="app.css?v=10">
 <style>
 .wrap { max-width: 640px; margin: 0 auto; padding: max(16px, env(safe-area-inset-top)) 16px 48px; display: flex; flex-direction: column; gap: 16px; }
-.card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
 .card h2 { margin: 0; font-size: 17px; }
 .card ol { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
-textarea { width: 100%; height: 90px; font: 12px var(--mono); border: 1px solid var(--line); border-radius: 8px; padding: 8px; }
+textarea { width: 100%; height: 90px; font: 12px var(--mono); border: 1px solid var(--line); border-radius: 8px; padding: 8px; background: var(--card); color: var(--ink); }
 .ok { color: var(--green); font-weight: 700; }
 .big { height: 48px; justify-content: center; font-size: 15px; }
 details summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
@@ -47,7 +48,7 @@ details summary { cursor: pointer; font-weight: 700; min-height: 44px; display: 
     <h2>On a computer (Chrome or Microsoft Edge)</h2>
     <ol>
       <li><b>One time:</b> show the bookmarks bar by pressing <b>Ctrl+Shift+B</b> (Mac: Cmd+Shift+B). In Edge it's called the Favorites bar.</li>
-      <li><b>One time:</b> drag this button onto the bookmarks bar: <a id="dragLink" href="#" class="btn primary" style="display:inline-flex;text-decoration:none;color:#fff;margin:4px 0" title="Drag me to your bookmarks bar">FX Sync</a><br>
+      <li><b>One time:</b> drag this button onto the bookmarks bar: <a id="dragLink" href="#" class="btn primary" style="display:inline-flex;text-decoration:none;margin:4px 0" title="Drag me to your bookmarks bar">FX Sync</a><br>
         <span class="hint">If dragging doesn't work: tap <b>Copy bookmark code</b> under "One-time setup" below. Then right-click the bookmarks bar → <b>Add page…</b> (Chrome) or <b>Add favorite</b> (Edge), name it FX Sync, and paste the code as the URL.</span></li>
       <li><b>Every Sunday:</b> open the <a href="https://www.myfxbook.com/forex-economic-calendar" target="_blank" rel="noopener">Myfxbook calendar</a> showing this week, then click <b>FX Sync</b> on the bookmarks bar.</li>
       <li>This page opens. The first time on this computer, paste your GitHub key (see "One-time setup" below). Then click <b>Send week to the app</b>.</li>
