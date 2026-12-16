@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:51:23Z",
+ "updated": "2026-12-16T15:21:10Z",
  "weekStart": "2026-12-13T13:30:00+00:00",
  "weekEnd": "2026-12-19T15:00:00+00:00",
  "mfbCoverage": {
@@ -505,7 +505,7 @@
     "currency": "USD",
     "impact": "medium",
     "time": "2026-12-16T15:00:00Z",
-    "previous": "0.5%",
+    "previous": "0.7%",
     "forecast": "0.7%",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/business-inventories-mom"
    },
@@ -538,7 +538,7 @@
     "impact": "medium",
     "time": "2026-12-16T15:30:00Z",
     "previous": "2.362M",
-    "forecast": "0.5M",
+    "forecast": "0.9M",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/eia-crude-oil-stocks-change"
    },
    "timeConflict": false,
@@ -554,7 +554,7 @@
     "impact": "medium",
     "time": "2026-12-16T15:30:00Z",
     "previous": "4.42M",
-    "forecast": "2.3M",
+    "forecast": "2.1M",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/eia-gasoline-stocks-change"
    },
    "timeConflict": false,
