@@ -29,6 +29,7 @@ const ZONES = [
   ['Australia/Sydney', 'Sydney'], ['UTC', 'UTC'],
 ];
 const MAJORS = ['EURUSD', 'GBPUSD', 'USDJPY', 'AUDUSD', 'USDCAD', 'USDCHF', 'NZDUSD', 'XAUUSD', 'GBPJPY', 'EURJPY'];
+const PRIMARY = ['AUD', 'CAD', 'CHF', 'CNY', 'EUR', 'GBP', 'JPY', 'NZD', 'USD'];
 const DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 
 const $ = (id) => document.getElementById(id);
@@ -40,7 +41,18 @@ const state = {
   tab: 'event', sentiment: null, sentErr: '', sentLoading: false,
   session: localStorage.getItem('mfbSession') || '',
   refreshTaps: [],
+  filter: JSON.parse(localStorage.getItem('curFilter') || 'null') || { mode: 'primary', picked: PRIMARY.slice() },
 };
+function activeCurrencies() {
+  if (state.filter.mode === 'all') return null;
+  if (state.filter.mode === 'primary') return new Set(PRIMARY);
+  return new Set(state.filter.picked);
+}
+function filterLabel() {
+  if (state.filter.mode === 'all') return 'All currencies';
+  if (state.filter.mode === 'primary') return 'Primary Forex Pairs';
+  return state.filter.picked.length ? state.filter.picked.join(', ') : 'None picked';
+}
 
 /* ---------- time helpers ---------- */
 function parts(date, zone) {
@@ -69,10 +81,11 @@ const toMs = (iso) => Date.parse(iso);
 
 /* ---------- build the week ---------- */
 function buildWeek(data) {
-  const events = data.events.map((e, i) => {
+  const allowed = activeCurrencies();
+  const events = data.events.map((e, i) => ({ ...e, id: i })).filter((e) => !allowed || allowed.has(e.currency)).map((e) => {
     const times = [e.ff, e.mfb].filter(Boolean).map((s) => toMs(s.time));
     const impact = [e.ff, e.mfb].filter(Boolean).some((s) => s.impact === 'high') ? 'high' : 'medium';
-    return { ...e, id: i, times, first: Math.min(...times), impact };
+    return { ...e, times, first: Math.min(...times), impact };
   });
   // Sunday that starts this week (New York).
   const firstFF = events.filter((e) => e.ff).map((e) => toMs(e.ff.time)).sort((a, b) => a - b)[0] ?? Date.now();
@@ -148,6 +161,7 @@ function render() {
   const days = state.days;
   if (!days.length) return;
   const first = days[0], last = days[6];
+  $('filterBtn').querySelector('span').textContent = filterLabel();
   $('weekTitle').textContent = `Week of ${first.label} – ${last.label}, ${last.p.y}`;
   const upd = state.data.updated ? new Date(state.data.updated) : null;
   showRefreshed();
@@ -450,6 +464,37 @@ $('tabSent').onclick = () => { state.tab = 'sent'; renderPanel(); };
 $('sentimentBtn').onclick = () => { openSheet(sentimentHtml()); $('sheetBody').dataset.view = 'sent'; };
 $('scrim').onclick = closeSheet;
 $('howBtn').onclick = showHow;
+$('filterBtn').onclick = showFilter;
+function allCurrencies() {
+  const set = new Set(PRIMARY);
+  if (state.data) for (const e of state.data.events) set.add(e.currency);
+  return [...set].sort();
+}
+function showFilter() {
+  const f = state.filter;
+  const radio = (v, label, hint) => `<label style="display:flex;gap:10px;align-items:flex-start;min-height:44px;padding:6px 0"><input type="radio" name="fmode" value="${v}" ${f.mode === v ? 'checked' : ''} style="width:20px;height:20px;margin-top:2px"><span><b>${label}</b><br><span class="hint">${hint}</span></span></label>`;
+  const boxes = allCurrencies().map((c) => `<label style="display:flex;gap:8px;align-items:center;min-height:44px;border:1px solid var(--line);border-radius:8px;padding:0 10px"><input type="checkbox" name="fcur" value="${c}" ${(f.mode === 'custom' ? f.picked : PRIMARY).includes(c) ? 'checked' : ''} style="width:20px;height:20px"><b>${c}</b></label>`).join('');
+  modal('Which currencies count?', `<div style="display:flex;flex-direction:column;gap:4px" id="filterForm">
+    ${radio('primary', 'Primary Forex Pairs', PRIMARY.join(', '))}
+    ${radio('all', 'All currencies', 'Every currency either site lists')}
+    ${radio('custom', 'Pick my own', 'Choose below')}
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:6px">${boxes}</div>
+    <div class="hint" style="margin-top:6px">Only news for these currencies shows, and only it blocks your trading windows.</div></div>`,
+    [['Cancel', ''], ['Apply', 'primary', () => {
+      const form = document.getElementById('filterForm');
+      const mode = form.querySelector('input[name=fmode]:checked').value;
+      const picked = [...form.querySelectorAll('input[name=fcur]:checked')].map((x) => x.value);
+      state.filter = { mode, picked };
+      localStorage.setItem('curFilter', JSON.stringify(state.filter));
+      state.selected = null;
+      state.days = buildWeek(state.data); render();
+      toast(`Showing: ${filterLabel()}`);
+    }]]);
+  // ticking a box switches to "Pick my own"
+  document.getElementById('filterForm').addEventListener('change', (ev) => {
+    if (ev.target.name === 'fcur') document.querySelector('input[name=fmode][value=custom]').checked = true;
+  });
+}
 $('refreshBtn').onclick = manualRefresh;
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeSheet(); $('modalWrap').hidden = true; } });
 window.matchMedia('(min-width: 900px)').addEventListener('change', () => { closeSheet(); renderPanel(); });
