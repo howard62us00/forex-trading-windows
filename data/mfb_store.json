@@ -967,7 +967,7 @@
   "currency": "EUR",
   "impact": "high",
   "time": "2026-12-18T07:00:00Z",
-  "previous": "-30.2",
+  "previous": "-30.1",
   "forecast": "-29.3",
   "url": "https://www.myfxbook.com/forex-economic-calendar/germany/gfk-consumer-confidence"
  },
@@ -976,7 +976,7 @@
   "currency": "GBP",
   "impact": "high",
   "time": "2026-12-18T07:00:00Z",
-  "previous": "0.7%",
+  "previous": "0.6%",
   "forecast": "-0.3%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/retail-sales-mom"
  },
@@ -985,7 +985,7 @@
   "currency": "GBP",
   "impact": "high",
   "time": "2026-12-18T07:00:00Z",
-  "previous": "2.3%",
+  "previous": "1.9%",
   "forecast": "2.4%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/retail-sales-yoy"
  },
@@ -994,7 +994,7 @@
   "currency": "GBP",
   "impact": "high",
   "time": "2026-12-18T07:00:00Z",
-  "previous": "2.5%",
+  "previous": "2.1%",
   "forecast": "2.6%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/retail-sales-ex-fuel-yoy"
  },
