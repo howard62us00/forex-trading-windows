@@ -5,7 +5,7 @@
   "impact": "medium",
   "time": "2026-12-21T15:00:00Z",
   "previous": "-16.9",
-  "forecast": "-17.0",
+  "forecast": "-17",
   "url": "https://www.myfxbook.com/forex-economic-calendar/euro-area/consumer-confidence"
  },
  {
@@ -31,8 +31,8 @@
   "currency": "GBP",
   "impact": "medium",
   "time": "2026-12-22T07:00:00Z",
-  "previous": "-\u00a319.9B",
-  "forecast": "-\u00a320.1B",
+  "previous": "\u00a3-19.9B",
+  "forecast": "\u00a3-20.1B",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/current-account"
  },
  {
@@ -41,7 +41,7 @@
   "impact": "medium",
   "time": "2026-12-22T08:00:00Z",
   "previous": "CHF23.7B",
-  "forecast": "CHF18B",
+  "forecast": "CHF18.0B",
   "url": "https://www.myfxbook.com/forex-economic-calendar/switzerland/current-account"
  },
  {
@@ -49,16 +49,25 @@
   "currency": "EUR",
   "impact": "medium",
   "time": "2026-12-22T09:00:00Z",
-  "previous": "-\u20ac7.82B",
-  "forecast": "-\u20ac6.9B",
+  "previous": "\u20ac-7.82B",
+  "forecast": "\u20ac-6.9B",
   "url": "https://www.myfxbook.com/forex-economic-calendar/spain/balance-of-trade"
+ },
+ {
+  "title": "FDI (YTD) YoY",
+  "currency": "CNY",
+  "impact": "medium",
+  "time": "2026-12-22T09:00:00Z",
+  "previous": "-2.4%",
+  "forecast": "-2.8%",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/china/fdi-ytd-yoy"
  },
  {
   "title": "Spanish Consumer Confidence",
   "currency": "EUR",
   "impact": "medium",
   "time": "2026-12-22T10:00:00Z",
-  "previous": "78",
+  "previous": "78.0",
   "forecast": "81.1",
   "url": "https://www.myfxbook.com/forex-economic-calendar/spain/consumer-confidence"
  },
