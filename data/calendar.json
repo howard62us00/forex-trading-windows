@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:17:11Z",
+ "updated": "2026-12-22T11:53:50Z",
  "weekStart": "2026-12-21T15:00:00+00:00",
  "weekEnd": "2026-12-25T23:30:00+00:00",
  "mfbCoverage": {
@@ -66,7 +66,7 @@
     "currency": "GBP",
     "impact": "medium",
     "time": "2026-12-22T07:00:00Z",
-    "previous": "\u00a3-19.9B",
+    "previous": "\u00a3-14.0B",
     "forecast": "\u00a3-20.1B",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/current-account"
    },
@@ -82,7 +82,7 @@
     "currency": "CHF",
     "impact": "medium",
     "time": "2026-12-22T08:00:00Z",
-    "previous": "CHF23.7B",
+    "previous": "CHF19.3B",
     "forecast": "CHF18.0B",
     "url": "https://www.myfxbook.com/forex-economic-calendar/switzerland/current-account"
    },
@@ -130,7 +130,7 @@
     "currency": "EUR",
     "impact": "medium",
     "time": "2026-12-22T10:00:00Z",
-    "previous": "78.0",
+    "previous": "78",
     "forecast": "81.1",
     "url": "https://www.myfxbook.com/forex-economic-calendar/spain/consumer-confidence"
    },
