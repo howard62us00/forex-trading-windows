@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:33:13Z",
+ "updated": "2026-12-23T03:39:48Z",
  "weekStart": "2026-12-21T15:00:00+00:00",
  "weekEnd": "2026-12-25T23:30:00+00:00",
  "mfbCoverage": {
@@ -66,8 +66,8 @@
     "currency": "GBP",
     "impact": "medium",
     "time": "2026-12-22T07:00:00Z",
-    "previous": "\u00a3-14.0B",
-    "forecast": "\u00a3-20.1B",
+    "previous": "-\u00a319.9B",
+    "forecast": "-\u00a320.1B",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/current-account"
    },
    "timeConflict": false,
@@ -82,8 +82,8 @@
     "currency": "CHF",
     "impact": "medium",
     "time": "2026-12-22T08:00:00Z",
-    "previous": "CHF19.3B",
-    "forecast": "CHF18.0B",
+    "previous": "CHF23.7B",
+    "forecast": "CHF18B",
     "url": "https://www.myfxbook.com/forex-economic-calendar/switzerland/current-account"
    },
    "timeConflict": false,
@@ -114,8 +114,8 @@
     "currency": "EUR",
     "impact": "medium",
     "time": "2026-12-22T09:00:00Z",
-    "previous": "\u20ac-7.82B",
-    "forecast": "\u20ac-6.9B",
+    "previous": "-\u20ac7.82B",
+    "forecast": "-\u20ac6.9B",
     "url": "https://www.myfxbook.com/forex-economic-calendar/spain/balance-of-trade"
    },
    "timeConflict": false,
@@ -146,7 +146,7 @@
     "currency": "USD",
     "impact": "high",
     "time": "2026-12-22T13:15:00Z",
-    "previous": "2.75K",
+    "previous": "1.25K",
     "forecast": "",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/adp-employment-change-weekly"
    },
@@ -186,7 +186,7 @@
     "currency": "USD",
     "impact": "medium",
     "time": "2026-12-22T15:00:00Z",
-    "previous": "102.4",
+    "previous": "103.3",
     "forecast": "101.6",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/cb-consumer-confidence"
    },
@@ -202,7 +202,7 @@
     "currency": "USD",
     "impact": "medium",
     "time": "2026-12-22T21:30:00Z",
-    "previous": "-1.432M",
+    "previous": "-1.432",
     "forecast": "",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/api-crude-oil-stock-change"
    },
@@ -221,6 +221,22 @@
     "previous": "",
     "forecast": "",
     "url": "https://www.myfxbook.com/forex-economic-calendar/japan/boj-monetary-policy-meeting-minutes"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "FDI (YTD) YoY",
+   "currency": "CNY",
+   "ff": null,
+   "mfb": {
+    "title": "FDI (YTD) YoY",
+    "currency": "CNY",
+    "impact": "medium",
+    "time": "2026-12-23T09:00:00Z",
+    "previous": "-2.4%",
+    "forecast": "-2.8%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/china/fdi-ytd-yoy"
    },
    "timeConflict": false,
    "impactConflict": false
@@ -315,7 +331,7 @@
     "impact": "high",
     "time": "2026-12-23T13:30:00Z",
     "previous": "0.5%",
-    "forecast": "0.3%",
+    "forecast": "0.4%",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/durable-goods-orders-ex-transp-mom"
    },
    "timeConflict": false,
@@ -331,7 +347,7 @@
     "impact": "high",
     "time": "2026-12-23T13:30:00Z",
     "previous": "0.2%",
-    "forecast": "0.1%",
+    "forecast": "-0.5%",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/durable-goods-orders-mom"
    },
    "timeConflict": false,
@@ -411,7 +427,7 @@
     "impact": "medium",
     "time": "2026-12-23T13:30:00Z",
     "previous": "0.3%",
-    "forecast": "0%",
+    "forecast": "0.0%",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/pce-price-index-mom"
    },
    "timeConflict": false,
