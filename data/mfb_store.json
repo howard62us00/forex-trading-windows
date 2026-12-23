@@ -130,7 +130,7 @@
   "currency": "USD",
   "impact": "medium",
   "time": "2026-12-23T12:00:00Z",
-  "previous": "7.32",
+  "previous": "7.32%",
   "forecast": "",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/mba-30-year-mortgage-rate"
  },
@@ -139,8 +139,8 @@
   "currency": "CAD",
   "impact": "medium",
   "time": "2026-12-23T13:30:00Z",
-  "previous": "",
-  "forecast": "0.1",
+  "previous": "0.2%",
+  "forecast": "0.1%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/canada/gdp-mom"
  },
  {
@@ -166,7 +166,7 @@
   "currency": "USD",
   "impact": "high",
   "time": "2026-12-23T13:30:00Z",
-  "previous": "0.7%",
+  "previous": "0.8%",
   "forecast": "0.3%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/personal-income-mom"
  },
@@ -175,7 +175,7 @@
   "currency": "USD",
   "impact": "medium",
   "time": "2026-12-23T13:30:00Z",
-  "previous": "3.8%",
+  "previous": "3.9%",
   "forecast": "3.7%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/pce-price-index-yoy"
  },
@@ -193,7 +193,7 @@
   "currency": "USD",
   "impact": "high",
   "time": "2026-12-23T13:30:00Z",
-  "previous": "0.2%",
+  "previous": "0.1%",
   "forecast": "-0.6%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/durable-goods-orders-mom"
  },
@@ -220,7 +220,7 @@
   "currency": "USD",
   "impact": "high",
   "time": "2026-12-23T13:30:00Z",
-  "previous": "0.3%",
+  "previous": "0.2%",
   "forecast": "0.3%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/personal-spending-mom"
  },
@@ -247,7 +247,7 @@
   "currency": "USD",
   "impact": "high",
   "time": "2026-12-23T13:30:00Z",
-  "previous": "1683.0K",
+  "previous": "1671.0K",
   "forecast": "1695.0K",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/continuing-jobless-claims"
  },
@@ -274,7 +274,7 @@
   "currency": "USD",
   "impact": "high",
   "time": "2026-12-23T15:00:00Z",
-  "previous": "0.701M",
+  "previous": "0.632M",
   "forecast": "0.652M",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/new-home-sales"
  },
@@ -283,7 +283,7 @@
   "currency": "USD",
   "impact": "high",
   "time": "2026-12-23T15:00:00Z",
-  "previous": "14.2%",
+  "previous": "2.8%",
   "forecast": "-5.8%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/new-home-sales-mom"
  },
@@ -301,8 +301,8 @@
   "currency": "USD",
   "impact": "medium",
   "time": "2026-12-23T15:30:00Z",
-  "previous": "3.109",
-  "forecast": "",
+  "previous": "3.109M",
+  "forecast": "1.8M",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/eia-gasoline-stocks-change"
  },
  {
