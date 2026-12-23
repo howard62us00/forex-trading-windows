@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:39:48Z",
+ "updated": "2026-12-23T10:54:02Z",
  "weekStart": "2026-12-21T15:00:00+00:00",
  "weekEnd": "2026-12-25T23:30:00+00:00",
  "mfbCoverage": {
@@ -282,6 +282,22 @@
    "impactConflict": true
   },
   {
+   "title": "Continuing Jobless Claims",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Continuing Jobless Claims",
+    "currency": "USD",
+    "impact": "high",
+    "time": "2026-12-23T13:30:00Z",
+    "previous": "1683.0K",
+    "forecast": "1695.0K",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/continuing-jobless-claims"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
    "title": "Core PCE Price Index YoY",
    "currency": "USD",
    "ff": null,
@@ -291,7 +307,7 @@
     "impact": "high",
     "time": "2026-12-23T13:30:00Z",
     "previous": "3.3%",
-    "forecast": "3.3%",
+    "forecast": "3.4%",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/core-pce-price-index-yoy"
    },
    "timeConflict": false,
@@ -331,7 +347,7 @@
     "impact": "high",
     "time": "2026-12-23T13:30:00Z",
     "previous": "0.5%",
-    "forecast": "0.4%",
+    "forecast": "0.5%",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/durable-goods-orders-ex-transp-mom"
    },
    "timeConflict": false,
@@ -347,7 +363,7 @@
     "impact": "high",
     "time": "2026-12-23T13:30:00Z",
     "previous": "0.2%",
-    "forecast": "-0.5%",
+    "forecast": "-0.6%",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/durable-goods-orders-mom"
    },
    "timeConflict": false,
@@ -418,6 +434,38 @@
    "impactConflict": false
   },
   {
+   "title": "Initial Jobless Claims",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Initial Jobless Claims",
+    "currency": "USD",
+    "impact": "high",
+    "time": "2026-12-23T13:30:00Z",
+    "previous": "181.0K",
+    "forecast": "190.0K",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/initial-jobless-claims"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Jobless Claims 4-week Average",
+   "currency": "USD",
+   "ff": null,
+   "mfb": {
+    "title": "Jobless Claims 4-week Average",
+    "currency": "USD",
+    "impact": "high",
+    "time": "2026-12-23T13:30:00Z",
+    "previous": "187.0K",
+    "forecast": "186.0K",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/jobless-claims-4-week-average"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
    "title": "PCE Price Index MoM",
    "currency": "USD",
    "ff": null,
@@ -427,7 +475,7 @@
     "impact": "medium",
     "time": "2026-12-23T13:30:00Z",
     "previous": "0.3%",
-    "forecast": "0.0%",
+    "forecast": "0.1%",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/pce-price-index-mom"
    },
    "timeConflict": false,
@@ -491,7 +539,7 @@
     "impact": "high",
     "time": "2026-12-23T15:00:00Z",
     "previous": "0.701M",
-    "forecast": "0.66M",
+    "forecast": "0.652M",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/new-home-sales"
    },
    "timeConflict": false,
@@ -522,8 +570,8 @@
     "currency": "USD",
     "impact": "medium",
     "time": "2026-12-23T15:30:00Z",
-    "previous": "-2.074",
-    "forecast": "",
+    "previous": "-2.074M",
+    "forecast": "-0.3M",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/eia-crude-oil-stocks-change"
    },
    "timeConflict": false,
