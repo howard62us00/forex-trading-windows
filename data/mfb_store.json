@@ -130,7 +130,7 @@
   "currency": "USD",
   "impact": "medium",
   "time": "2026-12-23T12:00:00Z",
-  "previous": "7.32%",
+  "previous": "7.32",
   "forecast": "",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/mba-30-year-mortgage-rate"
  },
@@ -139,8 +139,8 @@
   "currency": "CAD",
   "impact": "medium",
   "time": "2026-12-23T13:30:00Z",
-  "previous": "0.2%",
-  "forecast": "0.1%",
+  "previous": "",
+  "forecast": "0.1",
   "url": "https://www.myfxbook.com/forex-economic-calendar/canada/gdp-mom"
  },
  {
@@ -149,7 +149,7 @@
   "impact": "high",
   "time": "2026-12-23T13:30:00Z",
   "previous": "0.5%",
-  "forecast": "0.5%",
+  "forecast": "0.3%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/durable-goods-orders-ex-transp-mom"
  },
  {
@@ -158,7 +158,7 @@
   "impact": "medium",
   "time": "2026-12-23T13:30:00Z",
   "previous": "0.3%",
-  "forecast": "0.1%",
+  "forecast": "0%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/pce-price-index-mom"
  },
  {
@@ -166,7 +166,7 @@
   "currency": "USD",
   "impact": "high",
   "time": "2026-12-23T13:30:00Z",
-  "previous": "0.8%",
+  "previous": "0.7%",
   "forecast": "0.3%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/personal-income-mom"
  },
@@ -175,7 +175,7 @@
   "currency": "USD",
   "impact": "medium",
   "time": "2026-12-23T13:30:00Z",
-  "previous": "3.9%",
+  "previous": "3.8%",
   "forecast": "3.7%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/pce-price-index-yoy"
  },
@@ -193,8 +193,8 @@
   "currency": "USD",
   "impact": "high",
   "time": "2026-12-23T13:30:00Z",
-  "previous": "0.1%",
-  "forecast": "-0.6%",
+  "previous": "0.2%",
+  "forecast": "0.1%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/durable-goods-orders-mom"
  },
  {
@@ -212,7 +212,7 @@
   "impact": "high",
   "time": "2026-12-23T13:30:00Z",
   "previous": "3.3%",
-  "forecast": "3.4%",
+  "forecast": "3.3%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/core-pce-price-index-yoy"
  },
  {
@@ -220,7 +220,7 @@
   "currency": "USD",
   "impact": "high",
   "time": "2026-12-23T13:30:00Z",
-  "previous": "0.2%",
+  "previous": "0.3%",
   "forecast": "0.3%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/personal-spending-mom"
  },
@@ -274,8 +274,8 @@
   "currency": "USD",
   "impact": "high",
   "time": "2026-12-23T15:00:00Z",
-  "previous": "0.632M",
-  "forecast": "0.652M",
+  "previous": "0.701M",
+  "forecast": "0.66M",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/new-home-sales"
  },
  {
@@ -283,7 +283,7 @@
   "currency": "USD",
   "impact": "high",
   "time": "2026-12-23T15:00:00Z",
-  "previous": "2.8%",
+  "previous": "14.2%",
   "forecast": "-5.8%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/new-home-sales-mom"
  },
@@ -292,8 +292,8 @@
   "currency": "USD",
   "impact": "medium",
   "time": "2026-12-23T15:30:00Z",
-  "previous": "-2.074M",
-  "forecast": "-0.3M",
+  "previous": "-2.074",
+  "forecast": "",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/eia-crude-oil-stocks-change"
  },
  {
@@ -301,8 +301,8 @@
   "currency": "USD",
   "impact": "medium",
   "time": "2026-12-23T15:30:00Z",
-  "previous": "3.109M",
-  "forecast": "1.8M",
+  "previous": "3.109",
+  "forecast": "",
   "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/eia-gasoline-stocks-change"
  },
  {
@@ -318,10 +318,19 @@
   "title": "BoJ Gov Ueda Speech",
   "currency": "JPY",
   "impact": "medium",
-  "time": "2026-12-24T00:00:00Z",
+  "time": "2026-12-24T06:00:00Z",
   "previous": "",
   "forecast": "",
   "url": "https://www.myfxbook.com/forex-economic-calendar/japan/boj-gov-ueda-speech"
+ },
+ {
+  "title": "FDI (YTD) YoY",
+  "currency": "CNY",
+  "impact": "medium",
+  "time": "2026-12-24T09:00:00Z",
+  "previous": "-2.4%",
+  "forecast": "-2.8%",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/china/fdi-ytd-yoy"
  },
  {
   "title": "Continuing Jobless Claims",
