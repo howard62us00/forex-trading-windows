@@ -333,6 +333,15 @@
   "url": "https://www.myfxbook.com/forex-economic-calendar/china/fdi-ytd-yoy"
  },
  {
+  "title": "Spanish Consumer Confidence",
+  "currency": "EUR",
+  "impact": "medium",
+  "time": "2026-12-24T10:15:00Z",
+  "previous": "78.0",
+  "forecast": "81.1",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/spain/consumer-confidence"
+ },
+ {
   "title": "Continuing Jobless Claims",
   "currency": "USD",
   "impact": "high",
