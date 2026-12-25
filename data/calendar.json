@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:33:24Z",
+ "updated": "2026-12-25T01:48:49Z",
  "weekStart": "2026-12-21T15:00:00+00:00",
  "weekEnd": "2026-12-25T23:30:00+00:00",
  "mfbCoverage": {
@@ -610,6 +610,22 @@
    "impactConflict": false
   },
   {
+   "title": "BoJ Gov Ueda Speech",
+   "currency": "JPY",
+   "ff": null,
+   "mfb": {
+    "title": "BoJ Gov Ueda Speech",
+    "currency": "JPY",
+    "impact": "medium",
+    "time": "2026-12-24T00:00:00Z",
+    "previous": "",
+    "forecast": "",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/japan/boj-gov-ueda-speech"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
    "title": "BOJ Gov Ueda Speaks",
    "currency": "JPY",
    "ff": {
@@ -622,22 +638,6 @@
     "url": "https://www.forexfactory.com/calendar?day=dec23.2026"
    },
    "mfb": null,
-   "timeConflict": false,
-   "impactConflict": false
-  },
-  {
-   "title": "BoJ Gov Ueda Speech",
-   "currency": "JPY",
-   "ff": null,
-   "mfb": {
-    "title": "BoJ Gov Ueda Speech",
-    "currency": "JPY",
-    "impact": "medium",
-    "time": "2026-12-24T06:00:00Z",
-    "previous": "",
-    "forecast": "",
-    "url": "https://www.myfxbook.com/forex-economic-calendar/japan/boj-gov-ueda-speech"
-   },
    "timeConflict": false,
    "impactConflict": false
   },
