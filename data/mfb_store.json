@@ -385,5 +385,14 @@
   "previous": "2.4%",
   "forecast": "2.4%",
   "url": "https://www.myfxbook.com/forex-economic-calendar/japan/unemployment-rate"
+ },
+ {
+  "title": "Housing Starts YoY",
+  "currency": "JPY",
+  "impact": "medium",
+  "time": "2026-12-25T06:00:00Z",
+  "previous": "-10.0%",
+  "forecast": "0.5%",
+  "url": "https://www.myfxbook.com/forex-economic-calendar/japan/housing-starts-yoy"
  }
 ]

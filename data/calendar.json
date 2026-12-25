@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T01:48:49Z",
+ "updated": "2026-12-25T08:22:11Z",
  "weekStart": "2026-12-21T15:00:00+00:00",
  "weekEnd": "2026-12-25T23:30:00+00:00",
  "mfbCoverage": {
   "from": "2026-12-21",
-  "to": "2026-12-24"
+  "to": "2026-12-25"
  },
  "mfbSynced": "2026-12-20T13:39:36.749Z",
  "errors": [],
@@ -765,6 +765,22 @@
     "previous": "2.4%",
     "forecast": "2.4%",
     "url": "https://www.myfxbook.com/forex-economic-calendar/japan/unemployment-rate"
+   },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "Housing Starts YoY",
+   "currency": "JPY",
+   "ff": null,
+   "mfb": {
+    "title": "Housing Starts YoY",
+    "currency": "JPY",
+    "impact": "medium",
+    "time": "2026-12-25T06:00:00Z",
+    "previous": "-10.0%",
+    "forecast": "0.5%",
+    "url": "https://www.myfxbook.com/forex-economic-calendar/japan/housing-starts-yoy"
    },
    "timeConflict": false,
    "impactConflict": false
