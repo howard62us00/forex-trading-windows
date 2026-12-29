@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:05:20Z",
+ "updated": "2026-12-29T19:53:57Z",
  "weekStart": "2026-12-27T14:30:00+00:00",
  "weekEnd": "2026-12-31T19:00:00+00:00",
  "mfbCoverage": {
@@ -162,8 +162,8 @@
     "currency": "USD",
     "impact": "medium",
     "time": "2026-12-29T21:30:00Z",
-    "previous": "2.484",
-    "forecast": "",
+    "previous": "2.484M",
+    "forecast": "-2.1M",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/api-crude-oil-stock-change"
    },
    "timeConflict": false,
