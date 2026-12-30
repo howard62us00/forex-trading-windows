@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:51:58Z",
+ "updated": "2026-12-30T15:40:34Z",
  "weekStart": "2026-12-27T14:30:00+00:00",
  "weekEnd": "2026-12-31T19:00:00+00:00",
  "mfbCoverage": {
@@ -210,7 +210,7 @@
     "currency": "CHF",
     "impact": "medium",
     "time": "2026-12-30T08:00:00Z",
-    "previous": "106.1",
+    "previous": "105.4",
     "forecast": "105.6",
     "url": "https://www.myfxbook.com/forex-economic-calendar/switzerland/kof-leading-indicators"
    },
@@ -274,7 +274,7 @@
     "currency": "EUR",
     "impact": "high",
     "time": "2026-12-30T08:00:00Z",
-    "previous": "-1.0%",
+    "previous": "-0.9%",
     "forecast": "-0.8%",
     "url": "https://www.myfxbook.com/forex-economic-calendar/spain/retail-sales-yoy"
    },
@@ -290,7 +290,7 @@
     "currency": "EUR",
     "impact": "medium",
     "time": "2026-12-30T09:00:00Z",
-    "previous": "91.1",
+    "previous": "90.9",
     "forecast": "89.5",
     "url": "https://www.myfxbook.com/forex-economic-calendar/italy/business-confidence"
    },
@@ -371,7 +371,7 @@
     "impact": "medium",
     "time": "2026-12-30T15:30:00Z",
     "previous": "0.828M",
-    "forecast": "-2.1M",
+    "forecast": "-0.5M",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/eia-crude-oil-stocks-change"
    },
    "timeConflict": false,
@@ -387,7 +387,7 @@
     "impact": "medium",
     "time": "2026-12-30T15:30:00Z",
     "previous": "0.877M",
-    "forecast": "4.2M",
+    "forecast": "3.3M",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/eia-gasoline-stocks-change"
    },
    "timeConflict": false,
