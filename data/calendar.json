@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:53:57Z",
+ "updated": "2026-12-30T01:00:43Z",
  "weekStart": "2026-12-27T14:30:00+00:00",
  "weekEnd": "2026-12-31T19:00:00+00:00",
  "mfbCoverage": {
@@ -162,8 +162,8 @@
     "currency": "USD",
     "impact": "medium",
     "time": "2026-12-29T21:30:00Z",
-    "previous": "2.484M",
-    "forecast": "-2.1M",
+    "previous": "2.484",
+    "forecast": "",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/api-crude-oil-stock-change"
    },
    "timeConflict": false,
@@ -179,7 +179,7 @@
     "impact": "medium",
     "time": "2026-12-30T07:00:00Z",
     "previous": "-0.2%",
-    "forecast": "-0.4%",
+    "forecast": "-0.3%",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/nationwide-housing-prices-mom"
    },
    "timeConflict": false,
@@ -194,7 +194,7 @@
     "currency": "GBP",
     "impact": "medium",
     "time": "2026-12-30T07:00:00Z",
-    "previous": "0%",
+    "previous": "0.0%",
     "forecast": "0.2%",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-kingdom/nationwide-housing-prices-yoy"
    },
@@ -242,7 +242,7 @@
     "currency": "EUR",
     "impact": "medium",
     "time": "2026-12-30T08:00:00Z",
-    "previous": "4%",
+    "previous": "4.0%",
     "forecast": "3.7%",
     "url": "https://www.myfxbook.com/forex-economic-calendar/spain/inflation-rate-yoy"
    },
@@ -274,7 +274,7 @@
     "currency": "EUR",
     "impact": "high",
     "time": "2026-12-30T08:00:00Z",
-    "previous": "-1%",
+    "previous": "-1.0%",
     "forecast": "-0.8%",
     "url": "https://www.myfxbook.com/forex-economic-calendar/spain/retail-sales-yoy"
    },
@@ -323,7 +323,7 @@
     "impact": "medium",
     "time": "2026-12-30T11:00:00Z",
     "previous": "-32.1K",
-    "forecast": "-12K",
+    "forecast": "-12.0K",
     "url": "https://www.myfxbook.com/forex-economic-calendar/france/unemployment-benefit-claims"
    },
    "timeConflict": false,
@@ -370,8 +370,8 @@
     "currency": "USD",
     "impact": "medium",
     "time": "2026-12-30T15:30:00Z",
-    "previous": "0.828",
-    "forecast": "",
+    "previous": "0.828M",
+    "forecast": "-2.1M",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/eia-crude-oil-stocks-change"
    },
    "timeConflict": false,
@@ -386,8 +386,8 @@
     "currency": "USD",
     "impact": "medium",
     "time": "2026-12-30T15:30:00Z",
-    "previous": "0.877",
-    "forecast": "",
+    "previous": "0.877M",
+    "forecast": "4.2M",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/eia-gasoline-stocks-change"
    },
    "timeConflict": false,
