@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:53:19Z",
+ "updated": "2026-12-31T16:54:38Z",
  "weekStart": "2026-12-27T14:30:00+00:00",
  "weekEnd": "2026-12-31T19:00:00+00:00",
  "mfbCoverage": {
@@ -474,7 +474,7 @@
     "currency": "USD",
     "impact": "high",
     "time": "2026-12-31T13:30:00Z",
-    "previous": "1652.0K",
+    "previous": "1638.0K",
     "forecast": "1658.0K",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/continuing-jobless-claims"
    },
@@ -490,7 +490,7 @@
     "currency": "USD",
     "impact": "high",
     "time": "2026-12-31T13:30:00Z",
-    "previous": "181.0K",
+    "previous": "182.0K",
     "forecast": "185.0K",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/initial-jobless-claims"
    },
