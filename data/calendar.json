@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T00:10:47Z",
+ "updated": "2027-01-02T05:59:08Z",
  "weekStart": "2026-12-27T14:30:00+00:00",
- "weekEnd": "2026-12-31T19:00:00+00:00",
+ "weekEnd": "2027-01-03T14:00:00+00:00",
  "mfbCoverage": {
   "from": "2026-12-27",
   "to": "2026-12-31"
@@ -510,6 +510,22 @@
     "forecast": "187",
     "url": "https://www.myfxbook.com/forex-economic-calendar/united-states/jobless-claims-4-week-average"
    },
+   "timeConflict": false,
+   "impactConflict": false
+  },
+  {
+   "title": "President Trump Speaks",
+   "currency": "USD",
+   "ff": {
+    "title": "President Trump Speaks",
+    "currency": "USD",
+    "impact": "medium",
+    "time": "2027-01-02T14:00:00Z",
+    "forecast": "",
+    "previous": "",
+    "url": "https://www.forexfactory.com/calendar?day=jan2.2027"
+   },
+   "mfb": null,
    "timeConflict": false,
    "impactConflict": false
   }
